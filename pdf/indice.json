@@ -1,5 +1,5 @@
 {
- "checked": "28 Nov 2026",
+ "checked": "30 Nov 2026",
  "codice": "2b1f75",
  "valido_dal": "2026-11-19",
  "scade": "2026-12-02",
@@ -7,8 +7,8 @@
   "welding": {
    "nome": "Welding, fabrication & NDT",
    "url": "https://epcradar.com/pdf/2b1f75/welding.pdf",
-   "posti": 17,
-   "annunci": 17,
+   "posti": 14,
+   "annunci": 14,
    "nuove_14_giorni": 8,
    "nuove": [
     {
@@ -81,8 +81,14 @@
    "url": "https://epcradar.com/pdf/2b1f75/electrical.pdf",
    "posti": 31,
    "annunci": 31,
-   "nuove_14_giorni": 20,
+   "nuove_14_giorni": 21,
    "nuove": [
+    {
+     "title": "Instrument Technician II",
+     "company": "KBR",
+     "where": "Saudi Arabia · Rabigh",
+     "visto": "2026-11-30"
+    },
     {
      "title": "Electrical Supervisor (CAT A)",
      "company": "KBR",
@@ -90,7 +96,7 @@
      "visto": "2026-11-28"
     },
     {
-     "title": "Electrician",
+     "title": "Electrician (closes 30 Nov)",
      "company": "Kent",
      "where": "Australia",
      "visto": "2026-11-28"
@@ -106,22 +112,22 @@
      "company": "Kent",
      "where": "Australia",
      "visto": "2026-11-27"
-    },
-    {
-     "title": "TÉCNICO DE ELÉTRICA / Electrical Technician",
-     "company": "MODEC",
-     "where": "Brazil · Rio de Janeiro",
-     "visto": "2026-11-27"
     }
    ]
   },
   "mechanical": {
    "nome": "Mechanical & HVAC",
    "url": "https://epcradar.com/pdf/2b1f75/mechanical.pdf",
-   "posti": 25,
-   "annunci": 25,
-   "nuove_14_giorni": 14,
+   "posti": 26,
+   "annunci": 26,
+   "nuove_14_giorni": 15,
    "nuove": [
+    {
+     "title": "Rig Mechanic [Saipem 12K]",
+     "company": "Saipem (GPS AG)",
+     "where": "Mozambique",
+     "visto": "2026-11-30"
+    },
     {
      "title": "Construction Supervisor (Mechanical & Structural)",
      "company": "Wood",
@@ -145,22 +151,28 @@
      "company": "Saipem (GPS AG)",
      "where": "China",
      "visto": "2026-11-28"
-    },
-    {
-     "title": "Mechanical Technician",
-     "company": "MODEC",
-     "where": "Guyana",
-     "visto": "2026-11-28"
     }
    ]
   },
   "qaqc": {
    "nome": "QA/QC & inspection",
    "url": "https://epcradar.com/pdf/2b1f75/qaqc.pdf",
-   "posti": 210,
-   "annunci": 25,
-   "nuove_14_giorni": 18,
+   "posti": 209,
+   "annunci": 24,
+   "nuove_14_giorni": 17,
    "nuove": [
+    {
+     "title": "SR QC Engineer",
+     "company": "NMDC Energy",
+     "where": "UAE · Abu Dhabi",
+     "visto": "2026-11-30"
+    },
+    {
+     "title": "QA / QC Inspector (Civil works)",
+     "company": "Tecnimont (MAIRE) / MET T&S",
+     "where": "Saudi Arabia",
+     "visto": "2026-11-30"
+    },
     {
      "title": "Construction QC Engineer",
      "company": "Wood",
@@ -174,21 +186,9 @@
      "visto": "2026-11-28"
     },
     {
-     "title": "QA/QC Supervisor",
-     "company": "Wood",
-     "where": "Iraq · Basra",
-     "visto": "2026-11-28"
-    },
-    {
      "title": "Senior Quality Inspector (Civil)",
      "company": "McDermott",
      "where": "Sweden · Boden",
-     "visto": "2026-11-28"
-    },
-    {
-     "title": "QA/QC - Civil / Mech. / E&I",
-     "company": "L&T",
-     "where": "India · Ahmedabad",
      "visto": "2026-11-28"
     }
    ]
@@ -196,9 +196,9 @@
   "hse": {
    "nome": "HSE & safety",
    "url": "https://epcradar.com/pdf/2b1f75/hse.pdf",
-   "posti": 13,
-   "annunci": 13,
-   "nuove_14_giorni": 10,
+   "posti": 11,
+   "annunci": 11,
+   "nuove_14_giorni": 9,
    "nuove": [
     {
      "title": "Lockout Tag Out (LOTO) Technician",
@@ -273,13 +273,13 @@
      "visto": "2026-11-28"
     },
     {
-     "title": "Scaffolding Superintendent",
+     "title": "Scaffolding Superintendent (closes 6 Dec)",
      "company": "Technip Energies",
      "where": "United Kingdom · Middlesbrough",
      "visto": "2026-11-28"
     },
     {
-     "title": "Scaffolding Supervisor",
+     "title": "Scaffolding Supervisor (closes 17 Dec)",
      "company": "Technip Energies",
      "where": "United Kingdom · Middlesbrough",
      "visto": "2026-11-28"
@@ -301,10 +301,16 @@
   "commissioning": {
    "nome": "Commissioning & operations",
    "url": "https://epcradar.com/pdf/2b1f75/commissioning.pdf",
-   "posti": 31,
-   "annunci": 31,
-   "nuove_14_giorni": 14,
+   "posti": 30,
+   "annunci": 30,
+   "nuove_14_giorni": 15,
    "nuove": [
+    {
+     "title": "Senior Commissioning Engineer",
+     "company": "McDermott",
+     "where": "UAE · Dubai",
+     "visto": "2026-11-30"
+    },
     {
      "title": "Commissioning HVAC Supervisor [FPSO Kutei]",
      "company": "Saipem (GPS AG)",
@@ -328,21 +334,15 @@
      "company": "MODEC",
      "where": "Guyana",
      "visto": "2026-11-27"
-    },
-    {
-     "title": "Commissioning Technician - Instrumentation",
-     "company": "Kent",
-     "where": "Australia",
-     "visto": "2026-11-27"
     }
    ]
   },
   "supervision": {
    "nome": "Supervisors & foremen",
    "url": "https://epcradar.com/pdf/2b1f75/supervision.pdf",
-   "posti": 62,
-   "annunci": 62,
-   "nuove_14_giorni": 36,
+   "posti": 59,
+   "annunci": 59,
+   "nuove_14_giorni": 35,
    "nuove": [
     {
      "title": "I&C and Telecom Supervisor",
@@ -363,15 +363,15 @@
      "visto": "2026-11-28"
     },
     {
-     "title": "Scaffolding Superintendent",
+     "title": "Scaffolding Superintendent (closes 6 Dec)",
      "company": "Technip Energies",
      "where": "United Kingdom · Middlesbrough",
      "visto": "2026-11-28"
     },
     {
-     "title": "QA/QC Supervisor",
-     "company": "Wood",
-     "where": "Iraq · Basra",
+     "title": "Electrical Supervisor (CAT A)",
+     "company": "KBR",
+     "where": "Qatar · Ad Dawhah",
      "visto": "2026-11-28"
     }
    ]
@@ -379,15 +379,21 @@
   "engineering": {
    "nome": "Engineers & design",
    "url": "https://epcradar.com/pdf/2b1f75/engineering.pdf",
-   "posti": 41,
-   "annunci": 41,
-   "nuove_14_giorni": 23,
+   "posti": 37,
+   "annunci": 37,
+   "nuove_14_giorni": 22,
    "nuove": [
     {
-     "title": "Construction engineer F/M",
-     "company": "Technip Energies",
-     "where": "France · Nanterre",
-     "visto": "2026-11-28"
+     "title": "Senior Commissioning Engineer",
+     "company": "McDermott",
+     "where": "UAE · Dubai",
+     "visto": "2026-11-30"
+    },
+    {
+     "title": "SR QC Engineer",
+     "company": "NMDC Energy",
+     "where": "UAE · Abu Dhabi",
+     "visto": "2026-11-30"
     },
     {
      "title": "Construction QC Engineer",
@@ -405,12 +411,6 @@
      "title": "Commissioning Engineer",
      "company": "McDermott",
      "where": "United Arab Emirates · Abu Dhabi",
-     "visto": "2026-11-28"
-    },
-    {
-     "title": "Structural Field Engineer",
-     "company": "McDermott",
-     "where": "Sweden · Boden",
      "visto": "2026-11-28"
     }
    ]
