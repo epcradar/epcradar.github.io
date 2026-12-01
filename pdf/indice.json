@@ -1,5 +1,5 @@
 {
- "checked": "30 Nov 2026",
+ "checked": "1 Dec 2026",
  "codice": "2b1f75",
  "valido_dal": "2026-11-19",
  "scade": "2026-12-02",
@@ -79,9 +79,9 @@
   "electrical": {
    "nome": "Electrical & instrument",
    "url": "https://epcradar.com/pdf/2b1f75/electrical.pdf",
-   "posti": 31,
-   "annunci": 31,
-   "nuove_14_giorni": 21,
+   "posti": 29,
+   "annunci": 29,
+   "nuove_14_giorni": 20,
    "nuove": [
     {
      "title": "Instrument Technician II",
@@ -96,12 +96,6 @@
      "visto": "2026-11-28"
     },
     {
-     "title": "Electrician (closes 30 Nov)",
-     "company": "Kent",
-     "where": "Australia",
-     "visto": "2026-11-28"
-    },
-    {
      "title": "Electrical Technician I",
      "company": "KBR",
      "where": "Saudi Arabia · Jubail",
@@ -112,14 +106,20 @@
      "company": "Kent",
      "where": "Australia",
      "visto": "2026-11-27"
+    },
+    {
+     "title": "TÉCNICO DE ELÉTRICA / Electrical Technician",
+     "company": "MODEC",
+     "where": "Brazil · Rio de Janeiro",
+     "visto": "2026-11-27"
     }
    ]
   },
   "mechanical": {
    "nome": "Mechanical & HVAC",
    "url": "https://epcradar.com/pdf/2b1f75/mechanical.pdf",
-   "posti": 26,
-   "annunci": 26,
+   "posti": 24,
+   "annunci": 24,
    "nuove_14_giorni": 15,
    "nuove": [
     {
@@ -157,12 +157,12 @@
   "qaqc": {
    "nome": "QA/QC & inspection",
    "url": "https://epcradar.com/pdf/2b1f75/qaqc.pdf",
-   "posti": 209,
+   "posti": 208,
    "annunci": 24,
    "nuove_14_giorni": 17,
    "nuove": [
     {
-     "title": "SR QC Engineer",
+     "title": "SR QC Engineer (closes 4 Dec)",
      "company": "NMDC Energy",
      "where": "UAE · Abu Dhabi",
      "visto": "2026-11-30"
@@ -301,8 +301,8 @@
   "commissioning": {
    "nome": "Commissioning & operations",
    "url": "https://epcradar.com/pdf/2b1f75/commissioning.pdf",
-   "posti": 30,
-   "annunci": 30,
+   "posti": 26,
+   "annunci": 26,
    "nuove_14_giorni": 15,
    "nuove": [
     {
@@ -340,8 +340,8 @@
   "supervision": {
    "nome": "Supervisors & foremen",
    "url": "https://epcradar.com/pdf/2b1f75/supervision.pdf",
-   "posti": 59,
-   "annunci": 59,
+   "posti": 57,
+   "annunci": 57,
    "nuove_14_giorni": 35,
    "nuove": [
     {
@@ -379,8 +379,8 @@
   "engineering": {
    "nome": "Engineers & design",
    "url": "https://epcradar.com/pdf/2b1f75/engineering.pdf",
-   "posti": 37,
-   "annunci": 37,
+   "posti": 34,
+   "annunci": 34,
    "nuove_14_giorni": 22,
    "nuove": [
     {
@@ -390,7 +390,7 @@
      "visto": "2026-11-30"
     },
     {
-     "title": "SR QC Engineer",
+     "title": "SR QC Engineer (closes 4 Dec)",
      "company": "NMDC Energy",
      "where": "UAE · Abu Dhabi",
      "visto": "2026-11-30"
@@ -418,16 +418,16 @@
   "office": {
    "nome": "Procurement, planning & admin",
    "url": "https://epcradar.com/pdf/2b1f75/office.pdf",
-   "posti": 6,
-   "annunci": 6,
+   "posti": 5,
+   "annunci": 5,
    "nuove_14_giorni": 0,
    "nuove": []
   },
   "marine": {
    "nome": "Marine",
    "url": "https://epcradar.com/pdf/2b1f75/marine.pdf",
-   "posti": 5,
-   "annunci": 5,
+   "posti": 4,
+   "annunci": 4,
    "nuove_14_giorni": 1,
    "nuove": [
     {
