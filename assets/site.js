@@ -57,6 +57,8 @@ if(jl){
   function once(p,t){if(sent[p])return;sent[p]=1;gc(p,t)}
   var params=new URLSearchParams(location.search); var q0=params.get('q')||store.get('jq')||''; store.del('jq');
   var h=location.hash.slice(1);
+  // 1/12: gli stessi filtri anche come ?country=uae&trade=welding (link dai social e dai PDF); l'hash ha la precedenza
+  if(!h&&/(^|&)(country|trade|project|place|employer)=/.test(location.search.slice(1)))h=location.search.slice(1);
   // filtri nell'indirizzo, anche insieme: jobs.html#trade=welding&country=uae, #project=<id>, #place=ruwais, #q=rigger.
   // Vecchie forme ancora valide: #trade-welding, #in-uae, #at-ruwais, #uae. trade accetta anche il mestiere a parole (welder, qc).
   function fromHash(h){h=h||'';
@@ -79,7 +81,7 @@ if(jl){
   // D5 (25/11): gli annunci USA hanno la loro sezione e non entrano nei conteggi dei mestieri e del totale (come in home),
   // salvo quando si sceglie proprio il paese USA
   function usOut(c){return c.dataset.us&&st.c!==c.dataset.c}
-  function count(attr,key,skip){var n=0;cards.forEach(function(c){if(attr==='t'&&usOut(c))return;if(ok(c,skip)&&(attr==='t'?(' '+c.dataset.t+' ').indexOf(' '+key+' ')>-1:c.dataset.c===key))n++});return n}
+  function count(attr,key,skip){var n=0;cards.forEach(function(c){if(attr==='t'&&usOut(c))return;if(ok(c,skip)&&(attr==='t'?(' '+c.dataset.t+' ').indexOf(' '+key+' ')>-1:c.dataset.c===key))n+=(+c.dataset.n||1)});return n}
   function label(){var a=[];if(st.t)a.push(TN[st.t]||st.t);if(st.c)a.push(CN[st.c]||st.c);if(st.l)a.push(LL[st.l]||st.l);if(st.e)a.push(st.e);if(st.q)a.push('"'+st.q+'"');return a}
   function emptyBox(usn){
     var hd=$('#jempty-h'), bd=$('#jempty-b'), nt=W.filter(function(w){return NT.indexOf(w)>-1||NT.indexOf(w.replace(/s$/,''))>-1});
@@ -96,19 +98,19 @@ if(jl){
     once('jobs-none-'+(st.t||'any')+'-'+(st.c||'any'));
   }
   function apply(push){
-    W=norm(st.q).split(/\s+/).filter(Boolean); var shown=0, usn=0;
-    cards.forEach(function(c){var y=ok(c); if(y&&c.classList.contains('hide')){c.classList.remove('enter');void c.offsetWidth;c.classList.add('enter')} c.classList.toggle('hide',!y); if(y){if(usOut(c))usn++;else shown++}});
+    W=norm(st.q).split(/\s+/).filter(Boolean); var shown=0, usn=0, op=0;
+    cards.forEach(function(c){var y=ok(c); if(y&&c.classList.contains('hide')){c.classList.remove('enter');void c.offsetWidth;c.classList.add('enter')} c.classList.toggle('hide',!y); if(y){var w=+c.dataset.n||1;if(usOut(c))usn+=w;else{shown+=w;op+=(+c.dataset.o||1)}}});
     groups.forEach(function(g){g.classList.toggle('hide',!$$('.job:not(.hide)',g).length)});
     $$('[data-ft]').forEach(function(b){var n=count('t',b.dataset.ft,'t');b.querySelector('.n').textContent=n;b.classList.toggle('zero',!n);b.setAttribute('aria-pressed',String(b.dataset.ft===st.t))});
     $$('[data-fc]').forEach(function(b){var n=count('c',b.dataset.fc,'c');b.querySelector('.n').textContent=n;b.classList.toggle('zero',!n);b.setAttribute('aria-pressed',String(b.dataset.fc===st.c))});
-    $('#jn').textContent=shown; var lb=label(); $('#jwhat').textContent=(shown===1?'advert':'adverts')+(lb.length?' · '+lb.join(' · '):'');
+    $('#jn').textContent=shown; var lb=label(); $('#jwhat').textContent=(shown===1?'advert':'adverts')+' \u00b7 '+op+' opening'+(op===1?'':'s')+(lb.length?' · '+lb.join(' · '):'');
     var ju=$('#jus'); if(ju)ju.textContent=usn?' + '+usn+' in '+(CN['united-states']||'USA'):'';
     $('#jempty').classList.toggle('hide',shown>0); if(!shown)emptyBox(usn);
     var any=st.c||st.t||st.q||st.e||st.p||st.l; $('#jl').value=st.l; $('#je').value=st.e; $('#jp').value=st.p;
     if(document.activeElement!==jq&&jq.value!==st.q)jq.value=st.q;
     var af=$('#jactive'); af.innerHTML=st.l?'<button type="button" data-unl>Place: '+esc(LL[st.l]||st.l)+' <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="m15 9-6 6m0-6 6 6"/></svg><span class="sr">remove</span></button>':'';
     $('#jreset').hidden=!any; $('#jshare').hidden=!any; $('[data-clear]',jl).hidden=!st.q;
-    if(st.e||st.p||st.l){var mf=$('.more-f',jl); if(mf)mf.open=true}
+    if(st.e||st.l){var mf=$('.more-f',jl); if(mf)mf.open=true}
     // chips: the chosen one comes into view on its scrolling row
     $$('.chips.scroll [aria-pressed=true]').forEach(function(b){var r=b.parentNode;if(r.scrollWidth>r.clientWidth)r.scrollLeft=Math.max(0,b.offsetLeft-r.offsetLeft-24)});
     if(push){var a=[];if(st.t)a.push('trade='+st.t);if(st.c)a.push('country='+st.c);if(st.l)a.push('place='+st.l);if(st.p)a.push('project='+st.p);if(st.e)a.push('employer='+encodeURIComponent(st.e));if(st.q)a.push('q='+encodeURIComponent(st.q));
