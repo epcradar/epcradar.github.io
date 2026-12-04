@@ -1,5 +1,5 @@
 {
- "checked": "3 Dec 2026",
+ "checked": "4 Dec 2026",
  "codice": "9fa936",
  "valido_dal": "2026-12-03",
  "scade": "2026-12-16",
@@ -7,10 +7,16 @@
   "welding": {
    "nome": "Welding, fabrication & NDT",
    "url": "https://epcradar.com/pdf/9fa936/welding.pdf",
-   "posti": 14,
-   "annunci": 14,
-   "nuove_14_giorni": 8,
+   "posti": 15,
+   "annunci": 15,
+   "nuove_14_giorni": 9,
    "nuove": [
+    {
+     "title": "Inspection Engineer (Welding / Painting & Coating)",
+     "company": "KBR",
+     "where": "Kuwait · Kuwait City",
+     "visto": "2026-12-04"
+    },
     {
      "title": "Associate NDT Tech",
      "company": "McDermott",
@@ -34,20 +40,14 @@
      "company": "Saipem (GPS AG)",
      "where": "Angola",
      "visto": "2026-11-27"
-    },
-    {
-     "title": "NDT Engineer [Various Onshore projects]",
-     "company": "Saipem (GPS AG)",
-     "where": "Italy",
-     "visto": "2026-11-26"
     }
    ]
   },
   "piping": {
    "nome": "Piping",
    "url": "https://epcradar.com/pdf/9fa936/piping.pdf",
-   "posti": 10,
-   "annunci": 10,
+   "posti": 9,
+   "annunci": 9,
    "nuove_14_giorni": 4,
    "nuove": [
     {
@@ -84,6 +84,12 @@
    "nuove_14_giorni": 19,
    "nuove": [
     {
+     "title": "Electrical Supervisor - OSBL",
+     "company": "Wood",
+     "where": "Thailand · Si Racha",
+     "visto": "2026-12-04"
+    },
+    {
      "title": "Instrument Technician II",
      "company": "KBR",
      "where": "Saudi Arabia · Rabigh",
@@ -106,22 +112,22 @@
      "company": "Kent",
      "where": "Australia",
      "visto": "2026-11-27"
-    },
-    {
-     "title": "TÉCNICO DE ELÉTRICA / Electrical Technician",
-     "company": "MODEC",
-     "where": "Brazil · Rio de Janeiro",
-     "visto": "2026-11-27"
     }
    ]
   },
   "mechanical": {
    "nome": "Mechanical & HVAC",
    "url": "https://epcradar.com/pdf/9fa936/mechanical.pdf",
-   "posti": 23,
-   "annunci": 23,
-   "nuove_14_giorni": 14,
+   "posti": 24,
+   "annunci": 24,
+   "nuove_14_giorni": 15,
    "nuove": [
+    {
+     "title": "Inspection Engineer (Welding / Painting & Coating)",
+     "company": "KBR",
+     "where": "Kuwait · Kuwait City",
+     "visto": "2026-12-04"
+    },
     {
      "title": "Rig Mechanic [Saipem 12K]",
      "company": "Saipem (GPS AG)",
@@ -145,21 +151,15 @@
      "company": "Saipem (GPS AG)",
      "where": "Mozambique",
      "visto": "2026-11-28"
-    },
-    {
-     "title": "Commissioning HVAC Supervisor [FPSO Kutei]",
-     "company": "Saipem (GPS AG)",
-     "where": "China",
-     "visto": "2026-11-28"
     }
    ]
   },
   "qaqc": {
    "nome": "QA/QC & inspection",
    "url": "https://epcradar.com/pdf/9fa936/qaqc.pdf",
-   "posti": 207,
-   "annunci": 23,
-   "nuove_14_giorni": 17,
+   "posti": 205,
+   "annunci": 21,
+   "nuove_14_giorni": 15,
    "nuove": [
     {
      "title": "SR QC Engineer (closes 4 Dec)",
@@ -180,15 +180,15 @@
      "visto": "2026-11-28"
     },
     {
-     "title": "QC Engineer",
-     "company": "Wood",
-     "where": "Romania · Ploiesti",
-     "visto": "2026-11-28"
-    },
-    {
      "title": "Senior Quality Inspector (Civil)",
      "company": "McDermott",
      "where": "Sweden · Boden",
+     "visto": "2026-11-28"
+    },
+    {
+     "title": "QA/QC - Civil / Mech. / E&I",
+     "company": "L&T",
+     "where": "India · Ahmedabad",
      "visto": "2026-11-28"
     }
    ]
@@ -196,8 +196,8 @@
   "hse": {
    "nome": "HSE & safety",
    "url": "https://epcradar.com/pdf/9fa936/hse.pdf",
-   "posti": 11,
-   "annunci": 11,
+   "posti": 10,
+   "annunci": 10,
    "nuove_14_giorni": 8,
    "nuove": [
     {
@@ -262,9 +262,9 @@
   "scaffolding": {
    "nome": "Scaffolding",
    "url": "https://epcradar.com/pdf/9fa936/scaffolding.pdf",
-   "posti": 7,
-   "annunci": 7,
-   "nuove_14_giorni": 5,
+   "posti": 6,
+   "annunci": 6,
+   "nuove_14_giorni": 4,
    "nuove": [
     {
      "title": "Rigger / Scaffolder",
@@ -289,12 +289,6 @@
      "company": "McDermott",
      "where": "Mozambique · Maputo",
      "visto": "2026-11-27"
-    },
-    {
-     "title": "Scaffolding Inspector",
-     "company": "KBR",
-     "where": "UAE · Abu Dhabi",
-     "visto": "2026-11-20"
     }
    ]
   },
@@ -340,10 +334,16 @@
   "supervision": {
    "nome": "Supervisors & foremen",
    "url": "https://epcradar.com/pdf/9fa936/supervision.pdf",
-   "posti": 55,
-   "annunci": 55,
-   "nuove_14_giorni": 34,
+   "posti": 54,
+   "annunci": 54,
+   "nuove_14_giorni": 33,
    "nuove": [
+    {
+     "title": "Electrical Supervisor - OSBL",
+     "company": "Wood",
+     "where": "Thailand · Si Racha",
+     "visto": "2026-12-04"
+    },
     {
      "title": "I&C and Telecom Supervisor",
      "company": "Kent",
@@ -367,22 +367,22 @@
      "company": "Technip Energies",
      "where": "United Kingdom · Middlesbrough",
      "visto": "2026-11-28"
-    },
-    {
-     "title": "Electrical Supervisor (CAT A)",
-     "company": "KBR",
-     "where": "Qatar · Ad Dawhah",
-     "visto": "2026-11-28"
     }
    ]
   },
   "engineering": {
    "nome": "Engineers & design",
    "url": "https://epcradar.com/pdf/9fa936/engineering.pdf",
-   "posti": 33,
-   "annunci": 33,
-   "nuove_14_giorni": 21,
+   "posti": 31,
+   "annunci": 31,
+   "nuove_14_giorni": 19,
    "nuove": [
+    {
+     "title": "Inspection Engineer (Welding / Painting & Coating)",
+     "company": "KBR",
+     "where": "Kuwait · Kuwait City",
+     "visto": "2026-12-04"
+    },
     {
      "title": "Senior Commissioning Engineer",
      "company": "McDermott",
@@ -399,12 +399,6 @@
      "title": "Construction QC Engineer",
      "company": "Wood",
      "where": "Italy · Milan",
-     "visto": "2026-11-28"
-    },
-    {
-     "title": "QC Engineer",
-     "company": "Wood",
-     "where": "Romania · Ploiesti",
      "visto": "2026-11-28"
     },
     {
