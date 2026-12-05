@@ -1,5 +1,5 @@
 {
- "checked": "4 Dec 2026",
+ "checked": "5 Dec 2026",
  "codice": "9fa936",
  "valido_dal": "2026-12-03",
  "scade": "2026-12-16",
@@ -79,10 +79,16 @@
   "electrical": {
    "nome": "Electrical & instrument",
    "url": "https://epcradar.com/pdf/9fa936/electrical.pdf",
-   "posti": 29,
-   "annunci": 29,
-   "nuove_14_giorni": 19,
+   "posti": 30,
+   "annunci": 30,
+   "nuove_14_giorni": 20,
    "nuove": [
+    {
+     "title": "Electrical Foreman",
+     "company": "NMDC Energy",
+     "where": "United Arab Emirates · Abu Dhabi",
+     "visto": "2026-12-05"
+    },
     {
      "title": "Electrical Supervisor - OSBL",
      "company": "Wood",
@@ -106,22 +112,22 @@
      "company": "KBR",
      "where": "Saudi Arabia · Jubail",
      "visto": "2026-11-28"
-    },
-    {
-     "title": "Commissioning Technician - Instrumentation",
-     "company": "Kent",
-     "where": "Australia",
-     "visto": "2026-11-27"
     }
    ]
   },
   "mechanical": {
    "nome": "Mechanical & HVAC",
    "url": "https://epcradar.com/pdf/9fa936/mechanical.pdf",
-   "posti": 24,
-   "annunci": 24,
-   "nuove_14_giorni": 15,
+   "posti": 25,
+   "annunci": 25,
+   "nuove_14_giorni": 16,
    "nuove": [
+    {
+     "title": "PMC Commissioning Superintendent - Mechanical (offshore projects)",
+     "company": "Wood",
+     "where": "United Arab Emirates · Abu Dhabi",
+     "visto": "2026-12-05"
+    },
     {
      "title": "Inspection Engineer (Welding / Painting & Coating)",
      "company": "KBR",
@@ -145,28 +151,16 @@
      "company": "Wood",
      "where": "Papua New Guinea · Hides",
      "visto": "2026-11-28"
-    },
-    {
-     "title": "Rig Mechanic [Saipem 12K]",
-     "company": "Saipem (GPS AG)",
-     "where": "Mozambique",
-     "visto": "2026-11-28"
     }
    ]
   },
   "qaqc": {
    "nome": "QA/QC & inspection",
    "url": "https://epcradar.com/pdf/9fa936/qaqc.pdf",
-   "posti": 205,
-   "annunci": 21,
-   "nuove_14_giorni": 15,
+   "posti": 204,
+   "annunci": 20,
+   "nuove_14_giorni": 14,
    "nuove": [
-    {
-     "title": "SR QC Engineer (closes 4 Dec)",
-     "company": "NMDC Energy",
-     "where": "UAE · Abu Dhabi",
-     "visto": "2026-11-30"
-    },
     {
      "title": "QA / QC Inspector (Civil works)",
      "company": "Tecnimont (MAIRE) / MET T&S",
@@ -190,6 +184,12 @@
      "company": "L&T",
      "where": "India · Ahmedabad",
      "visto": "2026-11-28"
+    },
+    {
+     "title": "Project Environmental Inspector",
+     "company": "KBR",
+     "where": "Angola · Luanda",
+     "visto": "2026-11-27"
     }
    ]
   },
@@ -198,7 +198,7 @@
    "url": "https://epcradar.com/pdf/9fa936/hse.pdf",
    "posti": 10,
    "annunci": 10,
-   "nuove_14_giorni": 8,
+   "nuove_14_giorni": 6,
    "nuove": [
     {
      "title": "Lockout Tag Out (LOTO) Technician",
@@ -295,10 +295,16 @@
   "commissioning": {
    "nome": "Commissioning & operations",
    "url": "https://epcradar.com/pdf/9fa936/commissioning.pdf",
-   "posti": 25,
-   "annunci": 25,
-   "nuove_14_giorni": 15,
+   "posti": 26,
+   "annunci": 26,
+   "nuove_14_giorni": 16,
    "nuove": [
+    {
+     "title": "PMC Commissioning Superintendent - Mechanical (offshore projects)",
+     "company": "Wood",
+     "where": "United Arab Emirates · Abu Dhabi",
+     "visto": "2026-12-05"
+    },
     {
      "title": "Senior Commissioning Engineer",
      "company": "McDermott",
@@ -322,22 +328,28 @@
      "company": "Saipem (GPS AG)",
      "where": "China",
      "visto": "2026-11-28"
-    },
-    {
-     "title": "Utility Operator",
-     "company": "MODEC",
-     "where": "Guyana",
-     "visto": "2026-11-27"
     }
    ]
   },
   "supervision": {
    "nome": "Supervisors & foremen",
    "url": "https://epcradar.com/pdf/9fa936/supervision.pdf",
-   "posti": 54,
-   "annunci": 54,
+   "posti": 55,
+   "annunci": 55,
    "nuove_14_giorni": 33,
    "nuove": [
+    {
+     "title": "Electrical Foreman",
+     "company": "NMDC Energy",
+     "where": "United Arab Emirates · Abu Dhabi",
+     "visto": "2026-12-05"
+    },
+    {
+     "title": "PMC Commissioning Superintendent - Mechanical (offshore projects)",
+     "company": "Wood",
+     "where": "United Arab Emirates · Abu Dhabi",
+     "visto": "2026-12-05"
+    },
     {
      "title": "Electrical Supervisor - OSBL",
      "company": "Wood",
@@ -355,27 +367,15 @@
      "company": "Wood",
      "where": "Namibia · Swakopmund",
      "visto": "2026-11-28"
-    },
-    {
-     "title": "Structural Mechanical Piping (SMP) Supervisor",
-     "company": "Wood",
-     "where": "Papua New Guinea · Hides",
-     "visto": "2026-11-28"
-    },
-    {
-     "title": "Scaffolding Superintendent (closes 6 Dec)",
-     "company": "Technip Energies",
-     "where": "United Kingdom · Middlesbrough",
-     "visto": "2026-11-28"
     }
    ]
   },
   "engineering": {
    "nome": "Engineers & design",
    "url": "https://epcradar.com/pdf/9fa936/engineering.pdf",
-   "posti": 31,
-   "annunci": 31,
-   "nuove_14_giorni": 19,
+   "posti": 30,
+   "annunci": 30,
+   "nuove_14_giorni": 18,
    "nuove": [
     {
      "title": "Inspection Engineer (Welding / Painting & Coating)",
@@ -390,12 +390,6 @@
      "visto": "2026-11-30"
     },
     {
-     "title": "SR QC Engineer (closes 4 Dec)",
-     "company": "NMDC Energy",
-     "where": "UAE · Abu Dhabi",
-     "visto": "2026-11-30"
-    },
-    {
      "title": "Construction QC Engineer",
      "company": "Wood",
      "where": "Italy · Milan",
@@ -405,6 +399,12 @@
      "title": "Commissioning Engineer",
      "company": "McDermott",
      "where": "United Arab Emirates · Abu Dhabi",
+     "visto": "2026-11-28"
+    },
+    {
+     "title": "Structural Field Engineer",
+     "company": "McDermott",
+     "where": "Sweden · Boden",
      "visto": "2026-11-28"
     }
    ]
