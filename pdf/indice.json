@@ -1,5 +1,5 @@
 {
- "checked": "6 Dec 2026",
+ "checked": "7 Dec 2026",
  "codice": "9fa936",
  "valido_dal": "2026-12-03",
  "scade": "2026-12-16",
@@ -118,10 +118,16 @@
   "mechanical": {
    "nome": "Mechanical & HVAC",
    "url": "https://epcradar.com/pdf/9fa936/mechanical.pdf",
-   "posti": 24,
-   "annunci": 24,
-   "nuove_14_giorni": 15,
+   "posti": 25,
+   "annunci": 25,
+   "nuove_14_giorni": 16,
    "nuove": [
+    {
+     "title": "PMC Senior Construction Superintendent - Mechanical (closes 31 Dec)",
+     "company": "Wood",
+     "where": "United Arab Emirates · Abu Dhabi",
+     "visto": "2026-12-07"
+    },
     {
      "title": "Inspection Engineer (Welding / Painting & Coating)",
      "company": "KBR",
@@ -144,12 +150,6 @@
      "title": "Structural Mechanical Piping (SMP) Supervisor",
      "company": "Wood",
      "where": "Papua New Guinea · Hides",
-     "visto": "2026-11-28"
-    },
-    {
-     "title": "Rig Mechanic [Saipem 12K]",
-     "company": "Saipem (GPS AG)",
-     "where": "Mozambique",
      "visto": "2026-11-28"
     }
    ]
@@ -262,20 +262,14 @@
   "scaffolding": {
    "nome": "Scaffolding",
    "url": "https://epcradar.com/pdf/9fa936/scaffolding.pdf",
-   "posti": 6,
-   "annunci": 6,
-   "nuove_14_giorni": 4,
+   "posti": 5,
+   "annunci": 5,
+   "nuove_14_giorni": 3,
    "nuove": [
     {
      "title": "Rigger / Scaffolder",
      "company": "Wood",
      "where": "Equatorial Guinea",
-     "visto": "2026-11-28"
-    },
-    {
-     "title": "Scaffolding Superintendent (closes 6 Dec)",
-     "company": "Technip Energies",
-     "where": "United Kingdom · Middlesbrough",
      "visto": "2026-11-28"
     },
     {
@@ -334,10 +328,22 @@
   "supervision": {
    "nome": "Supervisors & foremen",
    "url": "https://epcradar.com/pdf/9fa936/supervision.pdf",
-   "posti": 53,
-   "annunci": 53,
-   "nuove_14_giorni": 31,
+   "posti": 62,
+   "annunci": 54,
+   "nuove_14_giorni": 32,
    "nuove": [
+    {
+     "title": "PMC Construction Site Lead (closes 31 Dec)",
+     "company": "Wood",
+     "where": "United Arab Emirates · Abu Dhabi",
+     "visto": "2026-12-07"
+    },
+    {
+     "title": "PMC Senior Construction Superintendent - Mechanical (closes 31 Dec)",
+     "company": "Wood",
+     "where": "United Arab Emirates · Abu Dhabi",
+     "visto": "2026-12-07"
+    },
     {
      "title": "Electrical Foreman (closes 30 Dec)",
      "company": "NMDC Energy",
@@ -355,26 +361,14 @@
      "company": "Kent",
      "where": "Canada",
      "visto": "2026-11-28"
-    },
-    {
-     "title": "Construction Supervisor (Mechanical & Structural)",
-     "company": "Wood",
-     "where": "Namibia · Swakopmund",
-     "visto": "2026-11-28"
-    },
-    {
-     "title": "Structural Mechanical Piping (SMP) Supervisor",
-     "company": "Wood",
-     "where": "Papua New Guinea · Hides",
-     "visto": "2026-11-28"
     }
    ]
   },
   "engineering": {
    "nome": "Engineers & design",
    "url": "https://epcradar.com/pdf/9fa936/engineering.pdf",
-   "posti": 30,
-   "annunci": 30,
+   "posti": 28,
+   "annunci": 28,
    "nuove_14_giorni": 18,
    "nuove": [
     {
