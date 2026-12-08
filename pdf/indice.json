@@ -1,5 +1,5 @@
 {
- "checked": "7 Dec 2026",
+ "checked": "8 Dec 2026",
  "codice": "9fa936",
  "valido_dal": "2026-12-03",
  "scade": "2026-12-16",
@@ -159,7 +159,7 @@
    "url": "https://epcradar.com/pdf/9fa936/qaqc.pdf",
    "posti": 204,
    "annunci": 20,
-   "nuove_14_giorni": 14,
+   "nuove_14_giorni": 13,
    "nuove": [
     {
      "title": "QA / QC Inspector (Civil works)",
@@ -328,9 +328,9 @@
   "supervision": {
    "nome": "Supervisors & foremen",
    "url": "https://epcradar.com/pdf/9fa936/supervision.pdf",
-   "posti": 62,
-   "annunci": 54,
-   "nuove_14_giorni": 32,
+   "posti": 61,
+   "annunci": 53,
+   "nuove_14_giorni": 30,
    "nuove": [
     {
      "title": "PMC Construction Site Lead (closes 31 Dec)",
