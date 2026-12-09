@@ -1,5 +1,5 @@
 {
- "checked": "8 Dec 2026",
+ "checked": "9 Dec 2026",
  "codice": "9fa936",
  "valido_dal": "2026-12-03",
  "scade": "2026-12-16",
@@ -7,8 +7,8 @@
   "welding": {
    "nome": "Welding, fabrication & NDT",
    "url": "https://epcradar.com/pdf/9fa936/welding.pdf",
-   "posti": 15,
-   "annunci": 15,
+   "posti": 14,
+   "annunci": 14,
    "nuove_14_giorni": 9,
    "nuove": [
     {
@@ -157,9 +157,9 @@
   "qaqc": {
    "nome": "QA/QC & inspection",
    "url": "https://epcradar.com/pdf/9fa936/qaqc.pdf",
-   "posti": 204,
-   "annunci": 20,
-   "nuove_14_giorni": 13,
+   "posti": 203,
+   "annunci": 19,
+   "nuove_14_giorni": 12,
    "nuove": [
     {
      "title": "QA / QC Inspector (Civil works)",
@@ -174,12 +174,6 @@
      "visto": "2026-11-28"
     },
     {
-     "title": "Senior Quality Inspector (Civil)",
-     "company": "McDermott",
-     "where": "Sweden · Boden",
-     "visto": "2026-11-28"
-    },
-    {
      "title": "QA/QC - Civil / Mech. / E&I",
      "company": "L&T",
      "where": "India · Ahmedabad",
@@ -190,21 +184,33 @@
      "company": "KBR",
      "where": "Angola · Luanda",
      "visto": "2026-11-27"
+    },
+    {
+     "title": "Dimensional QC Inspector [GPAJ & West Hub Tail]",
+     "company": "Saipem (GPS AG)",
+     "where": "Angola",
+     "visto": "2026-11-27"
     }
    ]
   },
   "hse": {
    "nome": "HSE & safety",
    "url": "https://epcradar.com/pdf/9fa936/hse.pdf",
-   "posti": 10,
-   "annunci": 10,
-   "nuove_14_giorni": 6,
+   "posti": 11,
+   "annunci": 11,
+   "nuove_14_giorni": 7,
    "nuove": [
     {
-     "title": "Lockout Tag Out (LOTO) Technician",
-     "company": "Kent",
-     "where": "Canada",
-     "visto": "2026-11-28"
+     "title": "Construction HSE Engineer (Safety Control Center Administrator)",
+     "company": "Tecnimont (MAIRE) / MET T&S",
+     "where": "Saudi Arabia · Safaniya",
+     "visto": "2026-12-09"
+    },
+    {
+     "title": "Construction HSE Engineer (Safety Control Center Operator)",
+     "company": "Tecnimont (MAIRE) / MET T&S",
+     "where": "Saudi Arabia · Safaniya",
+     "visto": "2026-12-09"
     },
     {
      "title": "Lead HSE Engineer",
@@ -222,12 +228,6 @@
      "title": "Líder HSE – Chile (HSE Lead)",
      "company": "Wood",
      "where": "Chile · Santiago",
-     "visto": "2026-11-26"
-    },
-    {
-     "title": "HSE Engineer",
-     "company": "KBR",
-     "where": "Kuwait · Kuwait City",
      "visto": "2026-11-26"
     }
    ]
@@ -294,6 +294,12 @@
    "nuove_14_giorni": 14,
    "nuove": [
     {
+     "title": "Construction HSE Engineer (Safety Control Center Operator)",
+     "company": "Tecnimont (MAIRE) / MET T&S",
+     "where": "Saudi Arabia · Safaniya",
+     "visto": "2026-12-09"
+    },
+    {
      "title": "Senior Commissioning Engineer",
      "company": "McDermott",
      "where": "UAE · Dubai",
@@ -316,12 +322,6 @@
      "company": "Saipem (GPS AG)",
      "where": "China",
      "visto": "2026-11-28"
-    },
-    {
-     "title": "Utility Operator",
-     "company": "MODEC",
-     "where": "Guyana",
-     "visto": "2026-11-27"
     }
    ]
   },
@@ -367,10 +367,22 @@
   "engineering": {
    "nome": "Engineers & design",
    "url": "https://epcradar.com/pdf/9fa936/engineering.pdf",
-   "posti": 28,
-   "annunci": 28,
-   "nuove_14_giorni": 18,
+   "posti": 30,
+   "annunci": 30,
+   "nuove_14_giorni": 20,
    "nuove": [
+    {
+     "title": "Construction HSE Engineer (Safety Control Center Administrator)",
+     "company": "Tecnimont (MAIRE) / MET T&S",
+     "where": "Saudi Arabia · Safaniya",
+     "visto": "2026-12-09"
+    },
+    {
+     "title": "Construction HSE Engineer (Safety Control Center Operator)",
+     "company": "Tecnimont (MAIRE) / MET T&S",
+     "where": "Saudi Arabia · Safaniya",
+     "visto": "2026-12-09"
+    },
     {
      "title": "Inspection Engineer (Welding / Painting & Coating)",
      "company": "KBR",
@@ -388,28 +400,23 @@
      "company": "Wood",
      "where": "Italy · Milan",
      "visto": "2026-11-28"
-    },
-    {
-     "title": "Commissioning Engineer",
-     "company": "McDermott",
-     "where": "United Arab Emirates · Abu Dhabi",
-     "visto": "2026-11-28"
-    },
-    {
-     "title": "Structural Field Engineer",
-     "company": "McDermott",
-     "where": "Sweden · Boden",
-     "visto": "2026-11-28"
     }
    ]
   },
   "office": {
    "nome": "Procurement, planning & admin",
    "url": "https://epcradar.com/pdf/9fa936/office.pdf",
-   "posti": 5,
-   "annunci": 5,
-   "nuove_14_giorni": 0,
-   "nuove": []
+   "posti": 6,
+   "annunci": 6,
+   "nuove_14_giorni": 1,
+   "nuove": [
+    {
+     "title": "Construction HSE Engineer (Safety Control Center Administrator)",
+     "company": "Tecnimont (MAIRE) / MET T&S",
+     "where": "Saudi Arabia · Safaniya",
+     "visto": "2026-12-09"
+    }
+   ]
   },
   "marine": {
    "nome": "Marine",
