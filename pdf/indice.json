@@ -1,5 +1,5 @@
 {
- "checked": "11 Dec 2026",
+ "checked": "12 Dec 2026",
  "codice": "9fa936",
  "valido_dal": "2026-12-03",
  "scade": "2026-12-16",
@@ -9,19 +9,13 @@
    "url": "https://epcradar.com/pdf/9fa936/welding.pdf",
    "posti": 13,
    "annunci": 13,
-   "nuove_14_giorni": 2,
+   "nuove_14_giorni": 1,
    "nuove": [
     {
      "title": "Inspection Engineer (Welding / Painting & Coating)",
      "company": "KBR",
      "where": "Kuwait · Kuwait City",
      "visto": "2026-12-04"
-    },
-    {
-     "title": "Associate NDT Tech",
-     "company": "McDermott",
-     "where": "Indonesia · Batam",
-     "visto": "2026-11-28"
     }
    ]
   },
@@ -30,22 +24,15 @@
    "url": "https://epcradar.com/pdf/9fa936/piping.pdf",
    "posti": 9,
    "annunci": 9,
-   "nuove_14_giorni": 1,
-   "nuove": [
-    {
-     "title": "Structural Mechanical Piping (SMP) Supervisor",
-     "company": "Wood",
-     "where": "Papua New Guinea · Hides",
-     "visto": "2026-11-28"
-    }
-   ]
+   "nuove_14_giorni": 0,
+   "nuove": []
   },
   "electrical": {
    "nome": "Electrical & instrument",
    "url": "https://epcradar.com/pdf/9fa936/electrical.pdf",
    "posti": 30,
    "annunci": 30,
-   "nuove_14_giorni": 5,
+   "nuove_14_giorni": 3,
    "nuove": [
     {
      "title": "Electrical Foreman (closes 30 Dec)",
@@ -64,27 +51,15 @@
      "company": "KBR",
      "where": "Saudi Arabia · Rabigh",
      "visto": "2026-11-30"
-    },
-    {
-     "title": "Electrical Supervisor (CAT A)",
-     "company": "KBR",
-     "where": "Qatar · Ad Dawhah",
-     "visto": "2026-11-28"
-    },
-    {
-     "title": "Electrical Technician I",
-     "company": "KBR",
-     "where": "Saudi Arabia · Jubail",
-     "visto": "2026-11-28"
     }
    ]
   },
   "mechanical": {
    "nome": "Mechanical & HVAC",
    "url": "https://epcradar.com/pdf/9fa936/mechanical.pdf",
-   "posti": 25,
-   "annunci": 25,
-   "nuove_14_giorni": 8,
+   "posti": 24,
+   "annunci": 24,
+   "nuove_14_giorni": 2,
    "nuove": [
     {
      "title": "PMC Senior Construction Superintendent - Mechanical (closes 31 Dec)",
@@ -97,24 +72,6 @@
      "company": "KBR",
      "where": "Kuwait · Kuwait City",
      "visto": "2026-12-04"
-    },
-    {
-     "title": "Rig Mechanic [Saipem 12K]",
-     "company": "Saipem (GPS AG)",
-     "where": "Mozambique",
-     "visto": "2026-11-30"
-    },
-    {
-     "title": "Construction Supervisor (Mechanical & Structural)",
-     "company": "Wood",
-     "where": "Namibia · Swakopmund",
-     "visto": "2026-11-28"
-    },
-    {
-     "title": "Structural Mechanical Piping (SMP) Supervisor",
-     "company": "Wood",
-     "where": "Papua New Guinea · Hides",
-     "visto": "2026-11-28"
     }
    ]
   },
@@ -123,25 +80,13 @@
    "url": "https://epcradar.com/pdf/9fa936/qaqc.pdf",
    "posti": 203,
    "annunci": 19,
-   "nuove_14_giorni": 3,
+   "nuove_14_giorni": 1,
    "nuove": [
     {
      "title": "QA / QC Inspector (Civil works)",
      "company": "Tecnimont (MAIRE) / MET T&S",
      "where": "Saudi Arabia",
      "visto": "2026-11-30"
-    },
-    {
-     "title": "Construction QC Engineer",
-     "company": "Wood",
-     "where": "Italy · Milan",
-     "visto": "2026-11-28"
-    },
-    {
-     "title": "QA/QC - Civil / Mech. / E&I",
-     "company": "L&T",
-     "where": "India · Ahmedabad",
-     "visto": "2026-11-28"
     }
    ]
   },
@@ -171,43 +116,23 @@
    "url": "https://epcradar.com/pdf/9fa936/rigging.pdf",
    "posti": 5,
    "annunci": 5,
-   "nuove_14_giorni": 1,
-   "nuove": [
-    {
-     "title": "Rigger / Scaffolder",
-     "company": "Wood",
-     "where": "Equatorial Guinea",
-     "visto": "2026-11-28"
-    }
-   ]
+   "nuove_14_giorni": 0,
+   "nuove": []
   },
   "scaffolding": {
    "nome": "Scaffolding",
    "url": "https://epcradar.com/pdf/9fa936/scaffolding.pdf",
    "posti": 5,
    "annunci": 5,
-   "nuove_14_giorni": 2,
-   "nuove": [
-    {
-     "title": "Rigger / Scaffolder",
-     "company": "Wood",
-     "where": "Equatorial Guinea",
-     "visto": "2026-11-28"
-    },
-    {
-     "title": "Scaffolding Supervisor (closes 17 Dec)",
-     "company": "Technip Energies",
-     "where": "United Kingdom · Middlesbrough",
-     "visto": "2026-11-28"
-    }
-   ]
+   "nuove_14_giorni": 0,
+   "nuove": []
   },
   "commissioning": {
    "nome": "Commissioning & operations",
    "url": "https://epcradar.com/pdf/9fa936/commissioning.pdf",
    "posti": 23,
    "annunci": 23,
-   "nuove_14_giorni": 4,
+   "nuove_14_giorni": 2,
    "nuove": [
     {
      "title": "Construction HSE Engineer (Safety Control Center Operator)",
@@ -220,27 +145,15 @@
      "company": "McDermott",
      "where": "UAE · Dubai",
      "visto": "2026-11-30"
-    },
-    {
-     "title": "Commissioning HVAC Supervisor [FPSO Kutei]",
-     "company": "Saipem (GPS AG)",
-     "where": "China",
-     "visto": "2026-11-28"
-    },
-    {
-     "title": "Commissioning Engineer",
-     "company": "McDermott",
-     "where": "United Arab Emirates · Abu Dhabi",
-     "visto": "2026-11-28"
     }
    ]
   },
   "supervision": {
    "nome": "Supervisors & foremen",
    "url": "https://epcradar.com/pdf/9fa936/supervision.pdf",
-   "posti": 60,
-   "annunci": 52,
-   "nuove_14_giorni": 12,
+   "posti": 59,
+   "annunci": 51,
+   "nuove_14_giorni": 4,
    "nuove": [
     {
      "title": "PMC Construction Site Lead (closes 31 Dec)",
@@ -265,12 +178,6 @@
      "company": "Wood",
      "where": "Thailand · Si Racha",
      "visto": "2026-12-04"
-    },
-    {
-     "title": "I&C and Telecom Supervisor",
-     "company": "Kent",
-     "where": "Canada",
-     "visto": "2026-11-28"
     }
    ]
   },
@@ -279,7 +186,7 @@
    "url": "https://epcradar.com/pdf/9fa936/engineering.pdf",
    "posti": 28,
    "annunci": 28,
-   "nuove_14_giorni": 8,
+   "nuove_14_giorni": 4,
    "nuove": [
     {
      "title": "Construction HSE Engineer (Safety Control Center Administrator)",
@@ -304,12 +211,6 @@
      "company": "McDermott",
      "where": "UAE · Dubai",
      "visto": "2026-11-30"
-    },
-    {
-     "title": "Construction QC Engineer",
-     "company": "Wood",
-     "where": "Italy · Milan",
-     "visto": "2026-11-28"
     }
    ]
   },
