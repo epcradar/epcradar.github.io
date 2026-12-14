@@ -1,5 +1,5 @@
 {
- "checked": "13 Dec 2026",
+ "checked": "14 Dec 2026",
  "codice": "9fa936",
  "valido_dal": "2026-12-03",
  "scade": "2026-12-16",
@@ -32,7 +32,7 @@
    "url": "https://epcradar.com/pdf/9fa936/electrical.pdf",
    "posti": 30,
    "annunci": 30,
-   "nuove_14_giorni": 3,
+   "nuove_14_giorni": 2,
    "nuove": [
     {
      "title": "Electrical Foreman (closes 30 Dec)",
@@ -45,20 +45,14 @@
      "company": "Wood",
      "where": "Thailand · Si Racha",
      "visto": "2026-12-04"
-    },
-    {
-     "title": "Instrument Technician II",
-     "company": "KBR",
-     "where": "Saudi Arabia · Rabigh",
-     "visto": "2026-11-30"
     }
    ]
   },
   "mechanical": {
    "nome": "Mechanical & HVAC",
    "url": "https://epcradar.com/pdf/9fa936/mechanical.pdf",
-   "posti": 24,
-   "annunci": 24,
+   "posti": 23,
+   "annunci": 23,
    "nuove_14_giorni": 2,
    "nuove": [
     {
@@ -80,15 +74,8 @@
    "url": "https://epcradar.com/pdf/9fa936/qaqc.pdf",
    "posti": 203,
    "annunci": 19,
-   "nuove_14_giorni": 1,
-   "nuove": [
-    {
-     "title": "QA / QC Inspector (Civil works)",
-     "company": "Tecnimont (MAIRE) / MET T&S",
-     "where": "Saudi Arabia",
-     "visto": "2026-11-30"
-    }
-   ]
+   "nuove_14_giorni": 0,
+   "nuove": []
   },
   "hse": {
    "nome": "HSE & safety",
@@ -132,19 +119,13 @@
    "url": "https://epcradar.com/pdf/9fa936/commissioning.pdf",
    "posti": 23,
    "annunci": 23,
-   "nuove_14_giorni": 2,
+   "nuove_14_giorni": 1,
    "nuove": [
     {
      "title": "Construction HSE Engineer (Safety Control Center Operator)",
      "company": "Tecnimont (MAIRE) / MET T&S",
      "where": "Saudi Arabia · Safaniya",
      "visto": "2026-12-09"
-    },
-    {
-     "title": "Senior Commissioning Engineer",
-     "company": "McDermott",
-     "where": "UAE · Dubai",
-     "visto": "2026-11-30"
     }
    ]
   },
@@ -186,7 +167,7 @@
    "url": "https://epcradar.com/pdf/9fa936/engineering.pdf",
    "posti": 28,
    "annunci": 28,
-   "nuove_14_giorni": 4,
+   "nuove_14_giorni": 3,
    "nuove": [
     {
      "title": "Construction HSE Engineer (Safety Control Center Administrator)",
@@ -205,12 +186,6 @@
      "company": "KBR",
      "where": "Kuwait · Kuwait City",
      "visto": "2026-12-04"
-    },
-    {
-     "title": "Senior Commissioning Engineer",
-     "company": "McDermott",
-     "where": "UAE · Dubai",
-     "visto": "2026-11-30"
     }
    ]
   },
