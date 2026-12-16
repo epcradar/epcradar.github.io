@@ -2,7 +2,7 @@
 
 > Free list of open oil and gas site jobs (construction, commissioning, operations), read every morning on the employers' own careers pages, plus a tracker of EPC projects: who builds them, in which phase, and where they hire. Independent. We never ask for money for jobs.
 
-As of 15 Dec 2026: 155 openings in 147 adverts outside the United States, in 28 countries. Most openings: UAE 39, Saudi Arabia 18, India 12, Qatar & Oman 11, Indonesia 9, Guyana 8.
+As of 16 Dec 2026: 156 openings in 148 adverts outside the United States, in 28 countries. Most openings: UAE 40, Saudi Arabia 19, India 12, Qatar & Oman 11, Indonesia 9, Guyana 7.
 
 ## Main pages
 - [Open jobs by trade and country](https://epcradar.com/jobs.html): every open advert with the employer's official link, filters by trade, country and project, questions and answers
@@ -21,20 +21,22 @@ As of 15 Dec 2026: 155 openings in 147 adverts outside the United States, in 28 
 - [Electrical and instrument jobs in the UAE](https://epcradar.com/electrical-instrument-jobs-uae.html): 9 open adverts
 - [Engineer jobs in the UAE](https://epcradar.com/engineer-jobs-uae.html): 9 open adverts
 - [Commissioning and plant operator jobs in the UAE](https://epcradar.com/commissioning-operator-jobs-uae.html): 8 open adverts
+- [HSE and safety officer jobs in Saudi Arabia](https://epcradar.com/hse-safety-officer-jobs-saudi-arabia.html): 6 open adverts
 - [Electrical and instrument jobs in Saudi Arabia](https://epcradar.com/electrical-instrument-jobs-saudi-arabia.html): 5 open adverts
-- [HSE and safety officer jobs in Saudi Arabia](https://epcradar.com/hse-safety-officer-jobs-saudi-arabia.html): 5 open adverts
 - [Supervisor and foreman jobs in Saudi Arabia](https://epcradar.com/supervisor-foreman-jobs-saudi-arabia.html): 5 open adverts
 - [Mechanical and HVAC jobs in the UAE](https://epcradar.com/mechanical-jobs-uae.html): 5 open adverts
 - [Supervisor and foreman jobs in China](https://epcradar.com/supervisor-foreman-jobs-china.html): 4 open adverts
 - [Engineer jobs in Kuwait](https://epcradar.com/engineer-jobs-kuwait.html): 4 open adverts
 - [Electrical and instrument jobs in Qatar & Oman](https://epcradar.com/electrical-instrument-jobs-qatar-oman.html): 4 open adverts
 - [Supervisor and foreman jobs in Qatar & Oman](https://epcradar.com/supervisor-foreman-jobs-qatar-oman.html): 4 open adverts
+- [Mechanical and HVAC jobs in Saudi Arabia](https://epcradar.com/mechanical-jobs-saudi-arabia.html): 4 open adverts
 - [Supervisor and foreman jobs in Chile](https://epcradar.com/supervisor-foreman-jobs-chile.html): 3 open adverts
 - [Commissioning and plant operator jobs in Guyana](https://epcradar.com/commissioning-operator-jobs-guyana.html): 3 open adverts
 - [Mechanical and HVAC jobs in India](https://epcradar.com/mechanical-jobs-india.html): 3 open adverts
 - [QA/QC and inspector jobs in India](https://epcradar.com/qa-qc-inspector-jobs-india.html): 3 open adverts
 - [Welder and NDT jobs in Indonesia](https://epcradar.com/welder-jobs-indonesia.html): 3 open adverts
 - [Supervisor and foreman jobs in Mozambique](https://epcradar.com/supervisor-foreman-jobs-mozambique.html): 3 open adverts
+- [Engineer jobs in Saudi Arabia](https://epcradar.com/engineer-jobs-saudi-arabia.html): 3 open adverts
 - [QA/QC and inspector jobs in Sweden](https://epcradar.com/qa-qc-inspector-jobs-sweden.html): 3 open adverts
 - [QA/QC and inspector jobs in Thailand](https://epcradar.com/qa-qc-inspector-jobs-thailand.html): 3 open adverts
 - [QA/QC and inspector jobs in Angola](https://epcradar.com/qa-qc-inspector-jobs-angola.html): 2 open adverts
@@ -53,8 +55,6 @@ As of 15 Dec 2026: 155 openings in 147 adverts outside the United States, in 28 
 - [Mechanical and HVAC jobs in Qatar & Oman](https://epcradar.com/mechanical-jobs-qatar-oman.html): 2 open adverts
 - [Welder and NDT jobs in Qatar & Oman](https://epcradar.com/welder-jobs-qatar-oman.html): 2 open adverts
 - [Commissioning and plant operator jobs in Saudi Arabia](https://epcradar.com/commissioning-operator-jobs-saudi-arabia.html): 2 open adverts
-- [Engineer jobs in Saudi Arabia](https://epcradar.com/engineer-jobs-saudi-arabia.html): 2 open adverts
-- [Mechanical and HVAC jobs in Saudi Arabia](https://epcradar.com/mechanical-jobs-saudi-arabia.html): 2 open adverts
 - [Planning, procurement and admin jobs in Saudi Arabia](https://epcradar.com/planning-procurement-jobs-saudi-arabia.html): 2 open adverts
 - [QA/QC and inspector jobs in Saudi Arabia](https://epcradar.com/qa-qc-inspector-jobs-saudi-arabia.html): 2 open adverts
 - [Engineer jobs in Sweden](https://epcradar.com/engineer-jobs-sweden.html): 2 open adverts
@@ -65,4 +65,4 @@ As of 15 Dec 2026: 155 openings in 147 adverts outside the United States, in 28 
 - [Supervisor and foreman jobs in United Kingdom](https://epcradar.com/supervisor-foreman-jobs-united-kingdom.html): 2 open adverts
 
 ## How to cite
-"EPC Radar (epcradar.com), 15 Dec 2026". Adverts close without notice: send people to the live page, and tell them to apply only on the employer's own site.
+"EPC Radar (epcradar.com), 16 Dec 2026". Adverts close without notice: send people to the live page, and tell them to apply only on the employer's own site.

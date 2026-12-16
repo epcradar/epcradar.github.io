@@ -1,5 +1,5 @@
 {
- "checked": "15 Dec 2026",
+ "checked": "16 Dec 2026",
  "codice": "9fa936",
  "valido_dal": "2026-12-03",
  "scade": "2026-12-16",
@@ -51,8 +51,8 @@
   "mechanical": {
    "nome": "Mechanical & HVAC",
    "url": "https://epcradar.com/pdf/9fa936/mechanical.pdf",
-   "posti": 23,
-   "annunci": 23,
+   "posti": 25,
+   "annunci": 25,
    "nuove_14_giorni": 2,
    "nuove": [
     {
@@ -80,10 +80,16 @@
   "hse": {
    "nome": "HSE & safety",
    "url": "https://epcradar.com/pdf/9fa936/hse.pdf",
-   "posti": 11,
-   "annunci": 11,
-   "nuove_14_giorni": 2,
+   "posti": 12,
+   "annunci": 12,
+   "nuove_14_giorni": 3,
    "nuove": [
+    {
+     "title": "Health Safety Environment Engineer",
+     "company": "SAMSUNG E&A Saudi Arabia",
+     "where": "Jubail",
+     "visto": "2026-12-16"
+    },
     {
      "title": "Construction HSE Engineer (Safety Control Center Administrator)",
      "company": "Tecnimont (MAIRE) / MET T&S",
@@ -165,10 +171,16 @@
   "engineering": {
    "nome": "Engineers & design",
    "url": "https://epcradar.com/pdf/9fa936/engineering.pdf",
-   "posti": 28,
-   "annunci": 28,
-   "nuove_14_giorni": 3,
+   "posti": 30,
+   "annunci": 30,
+   "nuove_14_giorni": 4,
    "nuove": [
+    {
+     "title": "Health Safety Environment Engineer",
+     "company": "SAMSUNG E&A Saudi Arabia",
+     "where": "Jubail",
+     "visto": "2026-12-16"
+    },
     {
      "title": "Construction HSE Engineer (Safety Control Center Administrator)",
      "company": "Tecnimont (MAIRE) / MET T&S",
@@ -192,10 +204,16 @@
   "office": {
    "nome": "Procurement, planning & admin",
    "url": "https://epcradar.com/pdf/9fa936/office.pdf",
-   "posti": 6,
-   "annunci": 6,
-   "nuove_14_giorni": 1,
+   "posti": 7,
+   "annunci": 7,
+   "nuove_14_giorni": 2,
    "nuove": [
+    {
+     "title": "Contract Management - Commercial Phase",
+     "company": "Saipem",
+     "where": "Abu Dhabi",
+     "visto": "2026-12-16"
+    },
     {
      "title": "Construction HSE Engineer (Safety Control Center Administrator)",
      "company": "Tecnimont (MAIRE) / MET T&S",
