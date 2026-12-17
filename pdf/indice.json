@@ -1,88 +1,210 @@
 {
- "checked": "16 Dec 2026",
- "codice": "9fa936",
- "valido_dal": "2026-12-03",
- "scade": "2026-12-16",
+ "checked": "17 Dec 2026",
+ "codice": "1565e0",
+ "valido_dal": "2026-12-17",
+ "scade": "2026-12-30",
  "mestieri": {
   "welding": {
    "nome": "Welding, fabrication & NDT",
-   "url": "https://epcradar.com/pdf/9fa936/welding.pdf",
-   "posti": 13,
-   "annunci": 13,
-   "nuove_14_giorni": 1,
+   "url": "https://epcradar.com/pdf/1565e0/welding.pdf",
+   "posti": 43,
+   "annunci": 43,
+   "nuove_14_giorni": 12,
    "nuove": [
     {
-     "title": "Inspection Engineer (Welding / Painting & Coating)",
-     "company": "KBR",
-     "where": "Kuwait · Kuwait City",
-     "visto": "2026-12-04"
+     "title": "Senior Structural Welder",
+     "company": "McDermott",
+     "where": "Indonesia · Batam",
+     "visto": "2026-12-16"
+    },
+    {
+     "title": "Boilermaker / Sheet metal fabricator (Caldeireiro Escalador)",
+     "company": "Wood",
+     "where": "Brazil · Macae",
+     "visto": "2026-12-14"
+    },
+    {
+     "title": "Boilermaker / Sheet metal fabricator (Caldeireiro)",
+     "company": "Wood",
+     "where": "Brazil · Macae",
+     "visto": "2026-12-14"
+    },
+    {
+     "title": "Welder (Soldador Escalador)",
+     "company": "Wood",
+     "where": "Brazil · Macae",
+     "visto": "2026-12-14"
+    },
+    {
+     "title": "NDT Aut Operator",
+     "company": "Allseas",
+     "where": "Netherlands · Nieuw-Vennep",
+     "visto": "2026-12-13"
     }
    ]
   },
   "piping": {
    "nome": "Piping",
-   "url": "https://epcradar.com/pdf/9fa936/piping.pdf",
-   "posti": 9,
-   "annunci": 9,
-   "nuove_14_giorni": 0,
-   "nuove": []
+   "url": "https://epcradar.com/pdf/1565e0/piping.pdf",
+   "posti": 58,
+   "annunci": 58,
+   "nuove_14_giorni": 12,
+   "nuove": [
+    {
+     "title": "Piping Engineering Designer II",
+     "company": "Wood",
+     "where": "Colombia · Cartagena",
+     "visto": "2026-12-16"
+    },
+    {
+     "title": "Piping Engineer",
+     "company": "L&T",
+     "where": "India · AMN Tower, Powai",
+     "visto": "2026-12-16"
+    },
+    {
+     "title": "Principal Piping Engineer",
+     "company": "McDermott",
+     "where": "India · Chennai",
+     "visto": "2026-12-15"
+    },
+    {
+     "title": "Senior Principal Piping Engineer",
+     "company": "McDermott",
+     "where": "India · Chennai",
+     "visto": "2026-12-14"
+    },
+    {
+     "title": "TPE V - Principal Pipeline Engineer",
+     "company": "Wood",
+     "where": "Saudi Arabia · Khobar",
+     "visto": "2026-12-14"
+    }
+   ]
   },
   "electrical": {
    "nome": "Electrical & instrument",
-   "url": "https://epcradar.com/pdf/9fa936/electrical.pdf",
-   "posti": 30,
-   "annunci": 30,
-   "nuove_14_giorni": 2,
+   "url": "https://epcradar.com/pdf/1565e0/electrical.pdf",
+   "posti": 150,
+   "annunci": 150,
+   "nuove_14_giorni": 35,
    "nuove": [
     {
-     "title": "Electrical Foreman (closes 30 Dec)",
-     "company": "NMDC Energy",
-     "where": "United Arab Emirates · Abu Dhabi",
-     "visto": "2026-12-05"
+     "title": "Senior Instrumentation & Controls Engineer",
+     "company": "Wood",
+     "where": "Canada · Edmonton",
+     "visto": "2026-12-16"
     },
     {
-     "title": "Electrical Supervisor - OSBL",
+     "title": "Instrument Technician",
+     "company": "SBM Offshore",
+     "where": "Guyana · Georgetown",
+     "visto": "2026-12-16"
+    },
+    {
+     "title": "Electrical Supervisor-ISBL",
      "company": "Wood",
      "where": "Thailand · Si Racha",
-     "visto": "2026-12-04"
+     "visto": "2026-12-16"
+    },
+    {
+     "title": "Instrument Technician (closes 21 Dec)",
+     "company": "Wood",
+     "where": "United Kingdom · Offshore",
+     "visto": "2026-12-15"
+    },
+    {
+     "title": "Senior / Lead Electrical Engineer",
+     "company": "Wood",
+     "where": "Canada · Calgary",
+     "visto": "2026-12-14"
     }
    ]
   },
   "mechanical": {
    "nome": "Mechanical & HVAC",
-   "url": "https://epcradar.com/pdf/9fa936/mechanical.pdf",
-   "posti": 25,
-   "annunci": 25,
-   "nuove_14_giorni": 2,
+   "url": "https://epcradar.com/pdf/1565e0/mechanical.pdf",
+   "posti": 160,
+   "annunci": 160,
+   "nuove_14_giorni": 31,
    "nuove": [
     {
-     "title": "PMC Senior Construction Superintendent - Mechanical (closes 31 Dec)",
-     "company": "Wood",
-     "where": "United Arab Emirates · Abu Dhabi",
-     "visto": "2026-12-07"
+     "title": "Assembly & Test Technician",
+     "company": "TechnipFMC",
+     "where": "Malaysia · Gelang Patah",
+     "visto": "2026-12-16"
     },
     {
-     "title": "Inspection Engineer (Welding / Painting & Coating)",
-     "company": "KBR",
-     "where": "Kuwait · Kuwait City",
-     "visto": "2026-12-04"
+     "title": "Associate Mechanical Engineer",
+     "company": "McDermott",
+     "where": "United Arab Emirates · Dubai",
+     "visto": "2026-12-16"
+    },
+    {
+     "title": "Blaster and Painter",
+     "company": "TechnipFMC",
+     "where": "United Arab Emirates · Abu Dhabi",
+     "visto": "2026-12-16"
+    },
+    {
+     "title": "Mechanic Technician I",
+     "company": "Halliburton",
+     "where": "Azerbaijan · Baku",
+     "visto": "2026-12-15"
+    },
+    {
+     "title": "Construction Mechanical Completion Engineer",
+     "company": "Tecnimont (MAIRE) / MET T&S",
+     "where": "Argentina · Bahia Blanca, Buenos Aires",
+     "visto": "2026-12-14"
     }
    ]
   },
   "qaqc": {
    "nome": "QA/QC & inspection",
-   "url": "https://epcradar.com/pdf/9fa936/qaqc.pdf",
-   "posti": 19,
-   "annunci": 19,
-   "nuove_14_giorni": 0,
-   "nuove": []
+   "url": "https://epcradar.com/pdf/1565e0/qaqc.pdf",
+   "posti": 65,
+   "annunci": 65,
+   "nuove_14_giorni": 11,
+   "nuove": [
+    {
+     "title": "Senior Quality Inspector",
+     "company": "McDermott",
+     "where": "Sweden · Boden",
+     "visto": "2026-12-16"
+    },
+    {
+     "title": "QA / QC Lead",
+     "company": "Wood",
+     "where": "Australia · Lytton",
+     "visto": "2026-12-15"
+    },
+    {
+     "title": "Site Quality Manager (closes 17 Dec)",
+     "company": "Technip Energies",
+     "where": "India · Noida",
+     "visto": "2026-12-15"
+    },
+    {
+     "title": "PMC Specialist QA/QC Engineer (closes 31 Dec)",
+     "company": "Wood",
+     "where": "United Arab Emirates · Abu Dhabi",
+     "visto": "2026-12-15"
+    },
+    {
+     "title": "E&I QC Inspector (Cutover)",
+     "company": "Wood",
+     "where": "Kazakhstan · Tengiz",
+     "visto": "2026-12-10"
+    }
+   ]
   },
   "hse": {
    "nome": "HSE & safety",
-   "url": "https://epcradar.com/pdf/9fa936/hse.pdf",
-   "posti": 12,
-   "annunci": 12,
-   "nuove_14_giorni": 3,
+   "url": "https://epcradar.com/pdf/1565e0/hse.pdf",
+   "posti": 63,
+   "annunci": 63,
+   "nuove_14_giorni": 20,
    "nuove": [
     {
      "title": "Health Safety Environment Engineer",
@@ -91,90 +213,169 @@
      "visto": "2026-12-16"
     },
     {
-     "title": "Construction HSE Engineer (Safety Control Center Administrator)",
-     "company": "Tecnimont (MAIRE) / MET T&S",
-     "where": "Saudi Arabia · Safaniya",
-     "visto": "2026-12-09"
+     "title": "HSE Manager",
+     "company": "L&T",
+     "where": "India · AMN Tower, Powai",
+     "visto": "2026-12-16"
     },
     {
-     "title": "Construction HSE Engineer (Safety Control Center Operator)",
-     "company": "Tecnimont (MAIRE) / MET T&S",
-     "where": "Saudi Arabia · Safaniya",
-     "visto": "2026-12-09"
+     "title": "Manager HSE",
+     "company": "L&T",
+     "where": "India · AMN Tower, Powai",
+     "visto": "2026-12-16"
+    },
+    {
+     "title": "HSE Officer",
+     "company": "L&T",
+     "where": "Saudi Arabia",
+     "visto": "2026-12-16"
+    },
+    {
+     "title": "HSE Specialist (closes 17 Dec)",
+     "company": "Wood",
+     "where": "Saudi Arabia",
+     "visto": "2026-12-16"
     }
    ]
   },
   "rigging": {
    "nome": "Rigging & lifting",
-   "url": "https://epcradar.com/pdf/9fa936/rigging.pdf",
-   "posti": 5,
-   "annunci": 5,
-   "nuove_14_giorni": 0,
-   "nuove": []
+   "url": "https://epcradar.com/pdf/1565e0/rigging.pdf",
+   "posti": 19,
+   "annunci": 19,
+   "nuove_14_giorni": 5,
+   "nuove": [
+    {
+     "title": "Rigging Foreman [Whiptail]",
+     "company": "Saipem (GPS AG)",
+     "where": "Guyana",
+     "visto": "2026-12-16"
+    },
+    {
+     "title": "Lifting Supervisor (closes 25 Dec)",
+     "company": "Wood",
+     "where": "United Arab Emirates · Abu Dhabi",
+     "visto": "2026-12-11"
+    },
+    {
+     "title": "Service Engineer Rigging",
+     "company": "Allseas",
+     "where": "Netherlands · Rotterdam",
+     "visto": "2026-12-08"
+    },
+    {
+     "title": "Rope Access Technician (Abseiler) Adhoc",
+     "company": "Wood",
+     "where": "Canada · St. John's",
+     "visto": "2026-12-07"
+    },
+    {
+     "title": "Construction Lifting Supervisor",
+     "company": "SBM Offshore",
+     "where": "China · Tianjin",
+     "visto": "2026-12-06"
+    }
+   ]
   },
   "scaffolding": {
    "nome": "Scaffolding",
-   "url": "https://epcradar.com/pdf/9fa936/scaffolding.pdf",
-   "posti": 5,
-   "annunci": 5,
+   "url": "https://epcradar.com/pdf/1565e0/scaffolding.pdf",
+   "posti": 10,
+   "annunci": 10,
    "nuove_14_giorni": 0,
    "nuove": []
   },
   "commissioning": {
    "nome": "Commissioning & operations",
-   "url": "https://epcradar.com/pdf/9fa936/commissioning.pdf",
-   "posti": 23,
-   "annunci": 23,
-   "nuove_14_giorni": 1,
+   "url": "https://epcradar.com/pdf/1565e0/commissioning.pdf",
+   "posti": 153,
+   "annunci": 153,
+   "nuove_14_giorni": 44,
    "nuove": [
     {
-     "title": "Construction HSE Engineer (Safety Control Center Operator)",
-     "company": "Tecnimont (MAIRE) / MET T&S",
-     "where": "Saudi Arabia · Safaniya",
-     "visto": "2026-12-09"
+     "title": "Commissioning Engineer",
+     "company": "SBM Offshore",
+     "where": "China · Qidong",
+     "visto": "2026-12-16"
+    },
+    {
+     "title": "Production Engineer (Fixed Term Contract)",
+     "company": "McDermott",
+     "where": "Indonesia · Batam",
+     "visto": "2026-12-16"
+    },
+    {
+     "title": "Field Professional, II",
+     "company": "Halliburton",
+     "where": "Malaysia · Kemaman",
+     "visto": "2026-12-16"
+    },
+    {
+     "title": "Operator Asst I-Cementing",
+     "company": "Halliburton",
+     "where": "Saudi Arabia · Khobar",
+     "visto": "2026-12-16"
+    },
+    {
+     "title": "Well Service Operator I-PM",
+     "company": "Halliburton",
+     "where": "Saudi Arabia · Khobar",
+     "visto": "2026-12-16"
     }
    ]
   },
   "supervision": {
    "nome": "Supervisors & foremen",
-   "url": "https://epcradar.com/pdf/9fa936/supervision.pdf",
-   "posti": 58,
-   "annunci": 50,
-   "nuove_14_giorni": 4,
+   "url": "https://epcradar.com/pdf/1565e0/supervision.pdf",
+   "posti": 181,
+   "annunci": 173,
+   "nuove_14_giorni": 52,
    "nuove": [
     {
-     "title": "PMC Construction Site Lead (closes 31 Dec)",
-     "company": "Wood",
-     "where": "United Arab Emirates · Abu Dhabi",
-     "visto": "2026-12-07"
+     "title": "Construction Preservation Superintendent",
+     "company": "SBM Offshore",
+     "where": "China · Tianjin",
+     "visto": "2026-12-16"
     },
     {
-     "title": "PMC Senior Construction Superintendent - Mechanical (closes 31 Dec)",
-     "company": "Wood",
-     "where": "United Arab Emirates · Abu Dhabi",
-     "visto": "2026-12-07"
+     "title": "Rigging Foreman [Whiptail]",
+     "company": "Saipem (GPS AG)",
+     "where": "Guyana",
+     "visto": "2026-12-16"
     },
     {
-     "title": "Electrical Foreman (closes 30 Dec)",
-     "company": "NMDC Energy",
-     "where": "United Arab Emirates · Abu Dhabi",
-     "visto": "2026-12-05"
+     "title": "Service Supervisor III- Coiled Tubing",
+     "company": "Halliburton",
+     "where": "India · Barmer",
+     "visto": "2026-12-16"
     },
     {
-     "title": "Electrical Supervisor - OSBL",
-     "company": "Wood",
-     "where": "Thailand · Si Racha",
-     "visto": "2026-12-04"
+     "title": "Process Supervisor [FPSO Baleine]",
+     "company": "Saipem (GPS AG)",
+     "where": "Ivory Coast",
+     "visto": "2026-12-16"
+    },
+    {
+     "title": "Reforma, Chiapas, Mexico - Supervisor de Slickline - Wireline and Perforating",
+     "company": "Halliburton",
+     "where": "Mexico · Reforma",
+     "visto": "2026-12-16"
     }
    ]
   },
   "engineering": {
    "nome": "Engineers & design",
-   "url": "https://epcradar.com/pdf/9fa936/engineering.pdf",
-   "posti": 30,
-   "annunci": 30,
-   "nuove_14_giorni": 4,
+   "url": "https://epcradar.com/pdf/1565e0/engineering.pdf",
+   "posti": 476,
+   "annunci": 476,
+   "nuove_14_giorni": 126,
    "nuove": [
+    {
+     "title": "Construction Engineer (closes 21 Dec)",
+     "company": "NMDC Energy",
+     "where": "United Arab Emirates · Abu Dhabi",
+     "visto": "2026-12-17"
+    },
     {
      "title": "Health Safety Environment Engineer",
      "company": "SAMSUNG E&A Saudi Arabia",
@@ -182,32 +383,38 @@
      "visto": "2026-12-16"
     },
     {
-     "title": "Construction HSE Engineer (Safety Control Center Administrator)",
-     "company": "Tecnimont (MAIRE) / MET T&S",
-     "where": "Saudi Arabia · Safaniya",
-     "visto": "2026-12-09"
+     "title": "Project Engineer - All Levels",
+     "company": "Subsea7",
+     "where": "Canada · St. John’s",
+     "visto": "2026-12-16"
     },
     {
-     "title": "Construction HSE Engineer (Safety Control Center Operator)",
-     "company": "Tecnimont (MAIRE) / MET T&S",
-     "where": "Saudi Arabia · Safaniya",
-     "visto": "2026-12-09"
+     "title": "Senior Instrumentation & Controls Engineer",
+     "company": "Wood",
+     "where": "Canada · Edmonton",
+     "visto": "2026-12-16"
     },
     {
-     "title": "Inspection Engineer (Welding / Painting & Coating)",
-     "company": "KBR",
-     "where": "Kuwait · Kuwait City",
-     "visto": "2026-12-04"
+     "title": "Commissioning Engineer",
+     "company": "SBM Offshore",
+     "where": "China · Qidong",
+     "visto": "2026-12-16"
     }
    ]
   },
   "office": {
    "nome": "Procurement, planning & admin",
-   "url": "https://epcradar.com/pdf/9fa936/office.pdf",
-   "posti": 7,
-   "annunci": 7,
-   "nuove_14_giorni": 2,
+   "url": "https://epcradar.com/pdf/1565e0/office.pdf",
+   "posti": 138,
+   "annunci": 138,
+   "nuove_14_giorni": 55,
    "nuove": [
+    {
+     "title": "Integrated Maintenance Planner Scheduler",
+     "company": "Wood",
+     "where": "Australia · Lytton",
+     "visto": "2026-12-17"
+    },
     {
      "title": "Contract Management - Commercial Phase",
      "company": "Saipem",
@@ -215,20 +422,63 @@
      "visto": "2026-12-16"
     },
     {
-     "title": "Construction HSE Engineer (Safety Control Center Administrator)",
-     "company": "Tecnimont (MAIRE) / MET T&S",
-     "where": "Saudi Arabia · Safaniya",
-     "visto": "2026-12-09"
+     "title": "Document Controller",
+     "company": "SBM Offshore",
+     "where": "China · Qidong",
+     "visto": "2026-12-16"
+    },
+    {
+     "title": "HSE Manager",
+     "company": "L&T",
+     "where": "India · AMN Tower, Powai",
+     "visto": "2026-12-16"
+    },
+    {
+     "title": "Manager HSE",
+     "company": "L&T",
+     "where": "India · AMN Tower, Powai",
+     "visto": "2026-12-16"
     }
    ]
   },
   "marine": {
    "nome": "Marine",
-   "url": "https://epcradar.com/pdf/9fa936/marine.pdf",
-   "posti": 4,
-   "annunci": 4,
-   "nuove_14_giorni": 0,
-   "nuove": []
+   "url": "https://epcradar.com/pdf/1565e0/marine.pdf",
+   "posti": 17,
+   "annunci": 17,
+   "nuove_14_giorni": 8,
+   "nuove": [
+    {
+     "title": "Lead Project Engineer - Marine Services",
+     "company": "Boskalis",
+     "where": "Netherlands · Papendrecht",
+     "visto": "2026-12-15"
+    },
+    {
+     "title": "Project Engineer - Marine Services",
+     "company": "Boskalis",
+     "where": "Netherlands · Papendrecht",
+     "visto": "2026-12-15"
+    },
+    {
+     "title": "Senior ROV Pilot Technician",
+     "company": "Boskalis",
+     "where": "United Kingdom · Aberdeen",
+     "visto": "2026-12-15"
+    },
+    {
+     "title": "GP Operator Ordinary Seaman",
+     "company": "SBM Offshore",
+     "where": "Guyana · Georgetown",
+     "visto": "2026-12-13"
+    },
+    {
+     "title": "Marine Package Engineer",
+     "company": "Yinson",
+     "where": "China",
+     "visto": "2026-12-09"
+    }
+   ]
   }
  }
 }

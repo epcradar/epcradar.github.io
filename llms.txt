@@ -2,7 +2,7 @@
 
 > Free list of open oil and gas site jobs (construction, commissioning, operations), read every morning on the employers' own careers pages, plus a tracker of EPC projects: who builds them, in which phase, and where they hire. Independent. We never ask for money for jobs.
 
-As of 16 Dec 2026: 156 openings in 148 adverts outside the United States, in 28 countries. Most openings: UAE 40, Saudi Arabia 19, India 12, Qatar & Oman 11, Indonesia 9, Guyana 7.
+As of 17 Dec 2026: 1060 openings in 1052 adverts outside the United States, in 53 countries. Most openings: UAE 150, India 107, Saudi Arabia 105, Brazil 62, United Kingdom 59, Qatar & Oman 55.
 
 ## Main pages
 - [Open jobs by trade and country](https://epcradar.com/jobs.html): every open advert with the employer's official link, filters by trade, country and project, questions and answers
@@ -17,52 +17,206 @@ As of 16 Dec 2026: 156 openings in 148 adverts outside the United States, in 28 
 - [News feed](https://epcradar.com/feed.xml)
 
 ## Jobs by trade and country
-- [Supervisor and foreman jobs in the UAE](https://epcradar.com/supervisor-foreman-jobs-uae.html): 16 open adverts
-- [Electrical and instrument jobs in the UAE](https://epcradar.com/electrical-instrument-jobs-uae.html): 9 open adverts
-- [Engineer jobs in the UAE](https://epcradar.com/engineer-jobs-uae.html): 9 open adverts
-- [Commissioning and plant operator jobs in the UAE](https://epcradar.com/commissioning-operator-jobs-uae.html): 8 open adverts
-- [HSE and safety officer jobs in Saudi Arabia](https://epcradar.com/hse-safety-officer-jobs-saudi-arabia.html): 6 open adverts
-- [Electrical and instrument jobs in Saudi Arabia](https://epcradar.com/electrical-instrument-jobs-saudi-arabia.html): 5 open adverts
-- [Supervisor and foreman jobs in Saudi Arabia](https://epcradar.com/supervisor-foreman-jobs-saudi-arabia.html): 5 open adverts
-- [Mechanical and HVAC jobs in the UAE](https://epcradar.com/mechanical-jobs-uae.html): 5 open adverts
-- [Supervisor and foreman jobs in China](https://epcradar.com/supervisor-foreman-jobs-china.html): 4 open adverts
-- [Engineer jobs in Kuwait](https://epcradar.com/engineer-jobs-kuwait.html): 4 open adverts
-- [Electrical and instrument jobs in Qatar & Oman](https://epcradar.com/electrical-instrument-jobs-qatar-oman.html): 4 open adverts
-- [Supervisor and foreman jobs in Qatar & Oman](https://epcradar.com/supervisor-foreman-jobs-qatar-oman.html): 4 open adverts
-- [Mechanical and HVAC jobs in Saudi Arabia](https://epcradar.com/mechanical-jobs-saudi-arabia.html): 4 open adverts
-- [Supervisor and foreman jobs in Chile](https://epcradar.com/supervisor-foreman-jobs-chile.html): 3 open adverts
-- [Commissioning and plant operator jobs in Guyana](https://epcradar.com/commissioning-operator-jobs-guyana.html): 3 open adverts
-- [Mechanical and HVAC jobs in India](https://epcradar.com/mechanical-jobs-india.html): 3 open adverts
-- [QA/QC and inspector jobs in India](https://epcradar.com/qa-qc-inspector-jobs-india.html): 3 open adverts
-- [Welder and NDT jobs in Indonesia](https://epcradar.com/welder-jobs-indonesia.html): 3 open adverts
-- [Supervisor and foreman jobs in Mozambique](https://epcradar.com/supervisor-foreman-jobs-mozambique.html): 3 open adverts
-- [Engineer jobs in Saudi Arabia](https://epcradar.com/engineer-jobs-saudi-arabia.html): 3 open adverts
-- [QA/QC and inspector jobs in Sweden](https://epcradar.com/qa-qc-inspector-jobs-sweden.html): 3 open adverts
-- [QA/QC and inspector jobs in Thailand](https://epcradar.com/qa-qc-inspector-jobs-thailand.html): 3 open adverts
+- [Engineer jobs in India](https://epcradar.com/engineer-jobs-india.html): 80 open adverts
+- [Engineer jobs in the UAE](https://epcradar.com/engineer-jobs-uae.html): 65 open adverts
+- [Supervisor and foreman jobs in the UAE](https://epcradar.com/supervisor-foreman-jobs-uae.html): 36 open adverts
+- [Engineer jobs in United Kingdom](https://epcradar.com/engineer-jobs-united-kingdom.html): 33 open adverts
+- [Electrical and instrument jobs in Saudi Arabia](https://epcradar.com/electrical-instrument-jobs-saudi-arabia.html): 25 open adverts
+- [Engineer jobs in Saudi Arabia](https://epcradar.com/engineer-jobs-saudi-arabia.html): 25 open adverts
+- [Mechanical and HVAC jobs in Saudi Arabia](https://epcradar.com/mechanical-jobs-saudi-arabia.html): 25 open adverts
+- [Electrical and instrument jobs in the UAE](https://epcradar.com/electrical-instrument-jobs-uae.html): 25 open adverts
+- [Engineer jobs in Singapore](https://epcradar.com/engineer-jobs-singapore.html): 24 open adverts
+- [Commissioning and plant operator jobs in the UAE](https://epcradar.com/commissioning-operator-jobs-uae.html): 24 open adverts
+- [Engineer jobs in China](https://epcradar.com/engineer-jobs-china.html): 23 open adverts
+- [Engineer jobs in Netherlands](https://epcradar.com/engineer-jobs-netherlands.html): 20 open adverts
+- [Mechanical and HVAC jobs in the UAE](https://epcradar.com/mechanical-jobs-uae.html): 19 open adverts
+- [Mechanical and HVAC jobs in India](https://epcradar.com/mechanical-jobs-india.html): 18 open adverts
+- [Planning, procurement and admin jobs in India](https://epcradar.com/planning-procurement-jobs-india.html): 18 open adverts
+- [Engineer jobs in Malaysia](https://epcradar.com/engineer-jobs-malaysia.html): 18 open adverts
+- [Planning, procurement and admin jobs in the UAE](https://epcradar.com/planning-procurement-jobs-uae.html): 18 open adverts
+- [Engineer jobs in Canada](https://epcradar.com/engineer-jobs-canada.html): 17 open adverts
+- [Engineer jobs in Iraq](https://epcradar.com/engineer-jobs-iraq.html): 16 open adverts
+- [Supervisor and foreman jobs in Qatar & Oman](https://epcradar.com/supervisor-foreman-jobs-qatar-oman.html): 15 open adverts
+- [Electrical and instrument jobs in India](https://epcradar.com/electrical-instrument-jobs-india.html): 14 open adverts
+- [Planning, procurement and admin jobs in Saudi Arabia](https://epcradar.com/planning-procurement-jobs-saudi-arabia.html): 14 open adverts
+- [Supervisor and foreman jobs in China](https://epcradar.com/supervisor-foreman-jobs-china.html): 13 open adverts
+- [Engineer jobs in Indonesia](https://epcradar.com/engineer-jobs-indonesia.html): 13 open adverts
+- [Engineer jobs in Mexico](https://epcradar.com/engineer-jobs-mexico.html): 13 open adverts
+- [Engineer jobs in Qatar & Oman](https://epcradar.com/engineer-jobs-qatar-oman.html): 13 open adverts
+- [HSE and safety officer jobs in Saudi Arabia](https://epcradar.com/hse-safety-officer-jobs-saudi-arabia.html): 13 open adverts
+- [Planning, procurement and admin jobs in United Kingdom](https://epcradar.com/planning-procurement-jobs-united-kingdom.html): 13 open adverts
+- [Mechanical and HVAC jobs in Brazil](https://epcradar.com/mechanical-jobs-brazil.html): 12 open adverts
+- [Commissioning and plant operator jobs in Saudi Arabia](https://epcradar.com/commissioning-operator-jobs-saudi-arabia.html): 12 open adverts
+- [Supervisor and foreman jobs in Saudi Arabia](https://epcradar.com/supervisor-foreman-jobs-saudi-arabia.html): 12 open adverts
+- [Engineer jobs in Australia](https://epcradar.com/engineer-jobs-australia.html): 11 open adverts
+- [Mechanical and HVAC jobs in China](https://epcradar.com/mechanical-jobs-china.html): 11 open adverts
+- [Pipefitter and piping jobs in India](https://epcradar.com/pipefitter-jobs-india.html): 11 open adverts
+- [Commissioning and plant operator jobs in Mexico](https://epcradar.com/commissioning-operator-jobs-mexico.html): 11 open adverts
+- [Supervisor and foreman jobs in Mexico](https://epcradar.com/supervisor-foreman-jobs-mexico.html): 11 open adverts
+- [Electrical and instrument jobs in United Kingdom](https://epcradar.com/electrical-instrument-jobs-united-kingdom.html): 11 open adverts
+- [Engineer jobs in Brazil](https://epcradar.com/engineer-jobs-brazil.html): 10 open adverts
+- [Supervisor and foreman jobs in Thailand](https://epcradar.com/supervisor-foreman-jobs-thailand.html): 10 open adverts
+- [QA/QC and inspector jobs in the UAE](https://epcradar.com/qa-qc-inspector-jobs-uae.html): 10 open adverts
+- [Welder and NDT jobs in Brazil](https://epcradar.com/welder-jobs-brazil.html): 9 open adverts
+- [Engineer jobs in Thailand](https://epcradar.com/engineer-jobs-thailand.html): 9 open adverts
+- [HSE and safety officer jobs in Brazil](https://epcradar.com/hse-safety-officer-jobs-brazil.html): 8 open adverts
+- [Electrical and instrument jobs in Canada](https://epcradar.com/electrical-instrument-jobs-canada.html): 8 open adverts
+- [Engineer jobs in Guyana](https://epcradar.com/engineer-jobs-guyana.html): 8 open adverts
+- [Mechanical and HVAC jobs in Netherlands](https://epcradar.com/mechanical-jobs-netherlands.html): 8 open adverts
+- [Electrical and instrument jobs in Qatar & Oman](https://epcradar.com/electrical-instrument-jobs-qatar-oman.html): 8 open adverts
+- [Mechanical and HVAC jobs in Qatar & Oman](https://epcradar.com/mechanical-jobs-qatar-oman.html): 8 open adverts
+- [Planning, procurement and admin jobs in Qatar & Oman](https://epcradar.com/planning-procurement-jobs-qatar-oman.html): 8 open adverts
+- [Welder and NDT jobs in Qatar & Oman](https://epcradar.com/welder-jobs-qatar-oman.html): 8 open adverts
+- [Electrical and instrument jobs in Thailand](https://epcradar.com/electrical-instrument-jobs-thailand.html): 8 open adverts
+- [QA/QC and inspector jobs in Thailand](https://epcradar.com/qa-qc-inspector-jobs-thailand.html): 8 open adverts
+- [HSE and safety officer jobs in the UAE](https://epcradar.com/hse-safety-officer-jobs-uae.html): 8 open adverts
+- [Commissioning and plant operator jobs in Argentina](https://epcradar.com/commissioning-operator-jobs-argentina.html): 7 open adverts
+- [Supervisor and foreman jobs in Brazil](https://epcradar.com/supervisor-foreman-jobs-brazil.html): 7 open adverts
+- [Commissioning and plant operator jobs in Guyana](https://epcradar.com/commissioning-operator-jobs-guyana.html): 7 open adverts
+- [Commissioning and plant operator jobs in Indonesia](https://epcradar.com/commissioning-operator-jobs-indonesia.html): 7 open adverts
+- [Planning, procurement and admin jobs in Indonesia](https://epcradar.com/planning-procurement-jobs-indonesia.html): 7 open adverts
+- [Supervisor and foreman jobs in Iraq](https://epcradar.com/supervisor-foreman-jobs-iraq.html): 7 open adverts
+- [Engineer jobs in Italy](https://epcradar.com/engineer-jobs-italy.html): 7 open adverts
+- [Commissioning and plant operator jobs in Malaysia](https://epcradar.com/commissioning-operator-jobs-malaysia.html): 7 open adverts
+- [Engineer jobs in Portugal](https://epcradar.com/engineer-jobs-portugal.html): 7 open adverts
+- [Planning, procurement and admin jobs in Singapore](https://epcradar.com/planning-procurement-jobs-singapore.html): 7 open adverts
+- [Commissioning and plant operator jobs in Thailand](https://epcradar.com/commissioning-operator-jobs-thailand.html): 7 open adverts
+- [Pipefitter and piping jobs in the UAE](https://epcradar.com/pipefitter-jobs-uae.html): 7 open adverts
+- [Mechanical and HVAC jobs in United Kingdom](https://epcradar.com/mechanical-jobs-united-kingdom.html): 7 open adverts
+- [Commissioning and plant operator jobs in Brazil](https://epcradar.com/commissioning-operator-jobs-brazil.html): 6 open adverts
+- [Supervisor and foreman jobs in Chile](https://epcradar.com/supervisor-foreman-jobs-chile.html): 6 open adverts
+- [Planning, procurement and admin jobs in China](https://epcradar.com/planning-procurement-jobs-china.html): 6 open adverts
+- [Pipefitter and piping jobs in China](https://epcradar.com/pipefitter-jobs-china.html): 6 open adverts
+- [Commissioning and plant operator jobs in India](https://epcradar.com/commissioning-operator-jobs-india.html): 6 open adverts
+- [HSE and safety officer jobs in India](https://epcradar.com/hse-safety-officer-jobs-india.html): 6 open adverts
+- [QA/QC and inspector jobs in India](https://epcradar.com/qa-qc-inspector-jobs-india.html): 6 open adverts
+- [Welder and NDT jobs in Indonesia](https://epcradar.com/welder-jobs-indonesia.html): 6 open adverts
+- [Engineer jobs in Kuwait](https://epcradar.com/engineer-jobs-kuwait.html): 6 open adverts
+- [Mechanical and HVAC jobs in Mexico](https://epcradar.com/mechanical-jobs-mexico.html): 6 open adverts
+- [Supervisor and foreman jobs in Mozambique](https://epcradar.com/supervisor-foreman-jobs-mozambique.html): 6 open adverts
+- [Electrical and instrument jobs in Netherlands](https://epcradar.com/electrical-instrument-jobs-netherlands.html): 6 open adverts
+- [Engineer jobs in Poland](https://epcradar.com/engineer-jobs-poland.html): 6 open adverts
+- [QA/QC and inspector jobs in Qatar & Oman](https://epcradar.com/qa-qc-inspector-jobs-qatar-oman.html): 6 open adverts
+- [Pipefitter and piping jobs in Saudi Arabia](https://epcradar.com/pipefitter-jobs-saudi-arabia.html): 6 open adverts
+- [QA/QC and inspector jobs in Saudi Arabia](https://epcradar.com/qa-qc-inspector-jobs-saudi-arabia.html): 6 open adverts
+- [Commissioning and plant operator jobs in Singapore](https://epcradar.com/commissioning-operator-jobs-singapore.html): 6 open adverts
+- [Pipefitter and piping jobs in Brazil](https://epcradar.com/pipefitter-jobs-brazil.html): 5 open adverts
+- [Commissioning and plant operator jobs in Iraq](https://epcradar.com/commissioning-operator-jobs-iraq.html): 5 open adverts
+- [Engineer jobs in Kazakhstan](https://epcradar.com/engineer-jobs-kazakhstan.html): 5 open adverts
+- [Commissioning and plant operator jobs in Libya](https://epcradar.com/commissioning-operator-jobs-libya.html): 5 open adverts
+- [Supervisor and foreman jobs in Netherlands](https://epcradar.com/supervisor-foreman-jobs-netherlands.html): 5 open adverts
+- [Commissioning and plant operator jobs in Qatar & Oman](https://epcradar.com/commissioning-operator-jobs-qatar-oman.html): 5 open adverts
+- [Electrical and instrument jobs in Singapore](https://epcradar.com/electrical-instrument-jobs-singapore.html): 5 open adverts
+- [Mechanical and HVAC jobs in Singapore](https://epcradar.com/mechanical-jobs-singapore.html): 5 open adverts
+- [Engineer jobs in Sweden](https://epcradar.com/engineer-jobs-sweden.html): 5 open adverts
+- [Planning, procurement and admin jobs in Thailand](https://epcradar.com/planning-procurement-jobs-thailand.html): 5 open adverts
+- [Engineer jobs in Vietnam](https://epcradar.com/engineer-jobs-vietnam.html): 5 open adverts
+- [Commissioning and plant operator jobs in Australia](https://epcradar.com/commissioning-operator-jobs-australia.html): 4 open adverts
+- [Mechanical and HVAC jobs in Australia](https://epcradar.com/mechanical-jobs-australia.html): 4 open adverts
+- [Planning, procurement and admin jobs in Australia](https://epcradar.com/planning-procurement-jobs-australia.html): 4 open adverts
+- [Supervisor and foreman jobs in Australia](https://epcradar.com/supervisor-foreman-jobs-australia.html): 4 open adverts
+- [Electrical and instrument jobs in Brazil](https://epcradar.com/electrical-instrument-jobs-brazil.html): 4 open adverts
+- [Pipefitter and piping jobs in Chile](https://epcradar.com/pipefitter-jobs-chile.html): 4 open adverts
+- [Commissioning and plant operator jobs in China](https://epcradar.com/commissioning-operator-jobs-china.html): 4 open adverts
+- [QA/QC and inspector jobs in China](https://epcradar.com/qa-qc-inspector-jobs-china.html): 4 open adverts
+- [Electrical and instrument jobs in Guyana](https://epcradar.com/electrical-instrument-jobs-guyana.html): 4 open adverts
+- [Mechanical and HVAC jobs in Guyana](https://epcradar.com/mechanical-jobs-guyana.html): 4 open adverts
+- [Supervisor and foreman jobs in Indonesia](https://epcradar.com/supervisor-foreman-jobs-indonesia.html): 4 open adverts
+- [Electrical and instrument jobs in Iraq](https://epcradar.com/electrical-instrument-jobs-iraq.html): 4 open adverts
+- [Mechanical and HVAC jobs in Iraq](https://epcradar.com/mechanical-jobs-iraq.html): 4 open adverts
+- [Planning, procurement and admin jobs in Iraq](https://epcradar.com/planning-procurement-jobs-iraq.html): 4 open adverts
+- [Commissioning and plant operator jobs in Italy](https://epcradar.com/commissioning-operator-jobs-italy.html): 4 open adverts
+- [Planning, procurement and admin jobs in Malaysia](https://epcradar.com/planning-procurement-jobs-malaysia.html): 4 open adverts
+- [Engineer jobs in Mozambique](https://epcradar.com/engineer-jobs-mozambique.html): 4 open adverts
+- [Planning, procurement and admin jobs in Netherlands](https://epcradar.com/planning-procurement-jobs-netherlands.html): 4 open adverts
+- [Welder and NDT jobs in Saudi Arabia](https://epcradar.com/welder-jobs-saudi-arabia.html): 4 open adverts
+- [Commissioning and plant operator jobs in Suriname](https://epcradar.com/commissioning-operator-jobs-suriname.html): 4 open adverts
+- [QA/QC and inspector jobs in Sweden](https://epcradar.com/qa-qc-inspector-jobs-sweden.html): 4 open adverts
+- [Supervisor and foreman jobs in Sweden](https://epcradar.com/supervisor-foreman-jobs-sweden.html): 4 open adverts
+- [HSE and safety officer jobs in Thailand](https://epcradar.com/hse-safety-officer-jobs-thailand.html): 4 open adverts
+- [Welder and NDT jobs in the UAE](https://epcradar.com/welder-jobs-uae.html): 4 open adverts
+- [Commissioning and plant operator jobs in United Kingdom](https://epcradar.com/commissioning-operator-jobs-united-kingdom.html): 4 open adverts
+- [Supervisor and foreman jobs in United Kingdom](https://epcradar.com/supervisor-foreman-jobs-united-kingdom.html): 4 open adverts
+- [Engineer jobs in Argentina](https://epcradar.com/engineer-jobs-argentina.html): 3 open adverts
+- [Electrical and instrument jobs in Australia](https://epcradar.com/electrical-instrument-jobs-australia.html): 3 open adverts
+- [Engineer jobs in Azerbaijan](https://epcradar.com/engineer-jobs-azerbaijan.html): 3 open adverts
+- [QA/QC and inspector jobs in Brazil](https://epcradar.com/qa-qc-inspector-jobs-brazil.html): 3 open adverts
+- [Rigger and crane jobs in Brazil](https://epcradar.com/rigger-jobs-brazil.html): 3 open adverts
+- [Supervisor and foreman jobs in Canada](https://epcradar.com/supervisor-foreman-jobs-canada.html): 3 open adverts
+- [Electrical and instrument jobs in China](https://epcradar.com/electrical-instrument-jobs-china.html): 3 open adverts
+- [Marine jobs in China](https://epcradar.com/marine-jobs-china.html): 3 open adverts
+- [Engineer jobs in Colombia](https://epcradar.com/engineer-jobs-colombia.html): 3 open adverts
+- [Engineer jobs in France](https://epcradar.com/engineer-jobs-france.html): 3 open adverts
+- [Supervisor and foreman jobs in India](https://epcradar.com/supervisor-foreman-jobs-india.html): 3 open adverts
+- [Electrical and instrument jobs in Indonesia](https://epcradar.com/electrical-instrument-jobs-indonesia.html): 3 open adverts
+- [Supervisor and foreman jobs in Italy](https://epcradar.com/supervisor-foreman-jobs-italy.html): 3 open adverts
+- [Planning, procurement and admin jobs in Kazakhstan](https://epcradar.com/planning-procurement-jobs-kazakhstan.html): 3 open adverts
+- [Mechanical and HVAC jobs in Malaysia](https://epcradar.com/mechanical-jobs-malaysia.html): 3 open adverts
+- [HSE and safety officer jobs in Mexico](https://epcradar.com/hse-safety-officer-jobs-mexico.html): 3 open adverts
+- [Planning, procurement and admin jobs in Mexico](https://epcradar.com/planning-procurement-jobs-mexico.html): 3 open adverts
+- [Engineer jobs in Papua New Guinea](https://epcradar.com/engineer-jobs-papua-new-guinea.html): 3 open adverts
+- [HSE and safety officer jobs in Qatar & Oman](https://epcradar.com/hse-safety-officer-jobs-qatar-oman.html): 3 open adverts
+- [Rigger and crane jobs in Qatar & Oman](https://epcradar.com/rigger-jobs-qatar-oman.html): 3 open adverts
+- [Scaffolder jobs in Qatar & Oman](https://epcradar.com/scaffolder-jobs-qatar-oman.html): 3 open adverts
+- [Rigger and crane jobs in Saudi Arabia](https://epcradar.com/rigger-jobs-saudi-arabia.html): 3 open adverts
+- [Pipefitter and piping jobs in Singapore](https://epcradar.com/pipefitter-jobs-singapore.html): 3 open adverts
+- [Mechanical and HVAC jobs in Thailand](https://epcradar.com/mechanical-jobs-thailand.html): 3 open adverts
+- [Marine jobs in the UAE](https://epcradar.com/marine-jobs-uae.html): 3 open adverts
+- [HSE and safety officer jobs in United Kingdom](https://epcradar.com/hse-safety-officer-jobs-united-kingdom.html): 3 open adverts
 - [QA/QC and inspector jobs in Angola](https://epcradar.com/qa-qc-inspector-jobs-angola.html): 2 open adverts
 - [Supervisor and foreman jobs in Angola](https://epcradar.com/supervisor-foreman-jobs-angola.html): 2 open adverts
 - [Welder and NDT jobs in Angola](https://epcradar.com/welder-jobs-angola.html): 2 open adverts
-- [Engineer jobs in Australia](https://epcradar.com/engineer-jobs-australia.html): 2 open adverts
-- [Electrical and instrument jobs in Guyana](https://epcradar.com/electrical-instrument-jobs-guyana.html): 2 open adverts
-- [Commissioning and plant operator jobs in India](https://epcradar.com/commissioning-operator-jobs-india.html): 2 open adverts
-- [Electrical and instrument jobs in India](https://epcradar.com/electrical-instrument-jobs-india.html): 2 open adverts
-- [Pipefitter and piping jobs in India](https://epcradar.com/pipefitter-jobs-india.html): 2 open adverts
+- [Mechanical and HVAC jobs in Argentina](https://epcradar.com/mechanical-jobs-argentina.html): 2 open adverts
+- [Planning, procurement and admin jobs in Argentina](https://epcradar.com/planning-procurement-jobs-argentina.html): 2 open adverts
+- [Planning, procurement and admin jobs in Brazil](https://epcradar.com/planning-procurement-jobs-brazil.html): 2 open adverts
+- [Engineer jobs in Brunei](https://epcradar.com/engineer-jobs-brunei.html): 2 open adverts
+- [Commissioning and plant operator jobs in Canada](https://epcradar.com/commissioning-operator-jobs-canada.html): 2 open adverts
+- [Mechanical and HVAC jobs in Canada](https://epcradar.com/mechanical-jobs-canada.html): 2 open adverts
+- [Planning, procurement and admin jobs in Canada](https://epcradar.com/planning-procurement-jobs-canada.html): 2 open adverts
+- [Electrical and instrument jobs in Chile](https://epcradar.com/electrical-instrument-jobs-chile.html): 2 open adverts
+- [Engineer jobs in Chile](https://epcradar.com/engineer-jobs-chile.html): 2 open adverts
+- [Mechanical and HVAC jobs in Chile](https://epcradar.com/mechanical-jobs-chile.html): 2 open adverts
+- [Engineer jobs in Germany](https://epcradar.com/engineer-jobs-germany.html): 2 open adverts
+- [Planning, procurement and admin jobs in Guyana](https://epcradar.com/planning-procurement-jobs-guyana.html): 2 open adverts
+- [Rigger and crane jobs in Guyana](https://epcradar.com/rigger-jobs-guyana.html): 2 open adverts
+- [Supervisor and foreman jobs in Guyana](https://epcradar.com/supervisor-foreman-jobs-guyana.html): 2 open adverts
+- [Welder and NDT jobs in India](https://epcradar.com/welder-jobs-india.html): 2 open adverts
+- [Mechanical and HVAC jobs in Indonesia](https://epcradar.com/mechanical-jobs-indonesia.html): 2 open adverts
 - [QA/QC and inspector jobs in Indonesia](https://epcradar.com/qa-qc-inspector-jobs-indonesia.html): 2 open adverts
 - [Scaffolder jobs in Indonesia](https://epcradar.com/scaffolder-jobs-indonesia.html): 2 open adverts
-- [Engineer jobs in Italy](https://epcradar.com/engineer-jobs-italy.html): 2 open adverts
+- [Pipefitter and piping jobs in Italy](https://epcradar.com/pipefitter-jobs-italy.html): 2 open adverts
+- [Electrical and instrument jobs in Kazakhstan](https://epcradar.com/electrical-instrument-jobs-kazakhstan.html): 2 open adverts
+- [Engineer jobs in Kenya](https://epcradar.com/engineer-jobs-kenya.html): 2 open adverts
+- [Commissioning and plant operator jobs in Kuwait](https://epcradar.com/commissioning-operator-jobs-kuwait.html): 2 open adverts
 - [HSE and safety officer jobs in Kuwait](https://epcradar.com/hse-safety-officer-jobs-kuwait.html): 2 open adverts
+- [Mechanical and HVAC jobs in Libya](https://epcradar.com/mechanical-jobs-libya.html): 2 open adverts
+- [Supervisor and foreman jobs in Libya](https://epcradar.com/supervisor-foreman-jobs-libya.html): 2 open adverts
+- [HSE and safety officer jobs in Malaysia](https://epcradar.com/hse-safety-officer-jobs-malaysia.html): 2 open adverts
+- [Supervisor and foreman jobs in Malaysia](https://epcradar.com/supervisor-foreman-jobs-malaysia.html): 2 open adverts
+- [Marine jobs in Mexico](https://epcradar.com/marine-jobs-mexico.html): 2 open adverts
+- [Electrical and instrument jobs in Mozambique](https://epcradar.com/electrical-instrument-jobs-mozambique.html): 2 open adverts
+- [Marine jobs in Mozambique](https://epcradar.com/marine-jobs-mozambique.html): 2 open adverts
+- [Planning, procurement and admin jobs in Mozambique](https://epcradar.com/planning-procurement-jobs-mozambique.html): 2 open adverts
+- [Commissioning and plant operator jobs in Netherlands](https://epcradar.com/commissioning-operator-jobs-netherlands.html): 2 open adverts
+- [Marine jobs in Netherlands](https://epcradar.com/marine-jobs-netherlands.html): 2 open adverts
+- [Pipefitter and piping jobs in Netherlands](https://epcradar.com/pipefitter-jobs-netherlands.html): 2 open adverts
 - [Supervisor and foreman jobs in Papua New Guinea](https://epcradar.com/supervisor-foreman-jobs-papua-new-guinea.html): 2 open adverts
-- [Mechanical and HVAC jobs in Qatar & Oman](https://epcradar.com/mechanical-jobs-qatar-oman.html): 2 open adverts
-- [Welder and NDT jobs in Qatar & Oman](https://epcradar.com/welder-jobs-qatar-oman.html): 2 open adverts
-- [Commissioning and plant operator jobs in Saudi Arabia](https://epcradar.com/commissioning-operator-jobs-saudi-arabia.html): 2 open adverts
-- [Planning, procurement and admin jobs in Saudi Arabia](https://epcradar.com/planning-procurement-jobs-saudi-arabia.html): 2 open adverts
-- [QA/QC and inspector jobs in Saudi Arabia](https://epcradar.com/qa-qc-inspector-jobs-saudi-arabia.html): 2 open adverts
-- [Engineer jobs in Sweden](https://epcradar.com/engineer-jobs-sweden.html): 2 open adverts
-- [Electrical and instrument jobs in Thailand](https://epcradar.com/electrical-instrument-jobs-thailand.html): 2 open adverts
-- [Supervisor and foreman jobs in Thailand](https://epcradar.com/supervisor-foreman-jobs-thailand.html): 2 open adverts
-- [Marine jobs in the UAE](https://epcradar.com/marine-jobs-uae.html): 2 open adverts
-- [Welder and NDT jobs in the UAE](https://epcradar.com/welder-jobs-uae.html): 2 open adverts
-- [Supervisor and foreman jobs in United Kingdom](https://epcradar.com/supervisor-foreman-jobs-united-kingdom.html): 2 open adverts
+- [HSE and safety officer jobs in Singapore](https://epcradar.com/hse-safety-officer-jobs-singapore.html): 2 open adverts
+- [Marine jobs in Singapore](https://epcradar.com/marine-jobs-singapore.html): 2 open adverts
+- [QA/QC and inspector jobs in Singapore](https://epcradar.com/qa-qc-inspector-jobs-singapore.html): 2 open adverts
+- [Engineer jobs in Spain](https://epcradar.com/engineer-jobs-spain.html): 2 open adverts
+- [Planning, procurement and admin jobs in Spain](https://epcradar.com/planning-procurement-jobs-spain.html): 2 open adverts
+- [Supervisor and foreman jobs in Suriname](https://epcradar.com/supervisor-foreman-jobs-suriname.html): 2 open adverts
+- [Electrical and instrument jobs in Sweden](https://epcradar.com/electrical-instrument-jobs-sweden.html): 2 open adverts
+- [Rigger and crane jobs in the UAE](https://epcradar.com/rigger-jobs-uae.html): 2 open adverts
+- [Commissioning and plant operator jobs in Uganda](https://epcradar.com/commissioning-operator-jobs-uganda.html): 2 open adverts
+- [Engineer jobs in Uganda](https://epcradar.com/engineer-jobs-uganda.html): 2 open adverts
+- [Pipefitter and piping jobs in United Kingdom](https://epcradar.com/pipefitter-jobs-united-kingdom.html): 2 open adverts
+- [QA/QC and inspector jobs in United Kingdom](https://epcradar.com/qa-qc-inspector-jobs-united-kingdom.html): 2 open adverts
+- [Welder and NDT jobs in United Kingdom](https://epcradar.com/welder-jobs-united-kingdom.html): 2 open adverts
+- [Commissioning and plant operator jobs in Venezuela](https://epcradar.com/commissioning-operator-jobs-venezuela.html): 2 open adverts
+- [Electrical and instrument jobs in Vietnam](https://epcradar.com/electrical-instrument-jobs-vietnam.html): 2 open adverts
+- [Mechanical and HVAC jobs in Vietnam](https://epcradar.com/mechanical-jobs-vietnam.html): 2 open adverts
 
 ## How to cite
-"EPC Radar (epcradar.com), 16 Dec 2026". Adverts close without notice: send people to the live page, and tell them to apply only on the employer's own site.
+"EPC Radar (epcradar.com), 17 Dec 2026". Adverts close without notice: send people to the live page, and tell them to apply only on the employer's own site.
