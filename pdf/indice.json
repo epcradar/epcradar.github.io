@@ -1,5 +1,5 @@
 {
- "checked": "17 Dec 2026",
+ "checked": "18 Dec 2026",
  "codice": "1565e0",
  "valido_dal": "2026-12-17",
  "scade": "2026-12-30",
@@ -7,10 +7,16 @@
   "welding": {
    "nome": "Welding, fabrication & NDT",
    "url": "https://epcradar.com/pdf/1565e0/welding.pdf",
-   "posti": 43,
-   "annunci": 43,
-   "nuove_14_giorni": 12,
+   "posti": 42,
+   "annunci": 42,
+   "nuove_14_giorni": 11,
    "nuove": [
+    {
+     "title": "Construction Quality Welding Inspector",
+     "company": "SBM Offshore",
+     "where": "China · Tianjin",
+     "visto": "2026-12-17"
+    },
     {
      "title": "Senior Structural Welder",
      "company": "McDermott",
@@ -34,22 +40,22 @@
      "company": "Wood",
      "where": "Brazil · Macae",
      "visto": "2026-12-14"
-    },
-    {
-     "title": "NDT Aut Operator",
-     "company": "Allseas",
-     "where": "Netherlands · Nieuw-Vennep",
-     "visto": "2026-12-13"
     }
    ]
   },
   "piping": {
    "nome": "Piping",
    "url": "https://epcradar.com/pdf/1565e0/piping.pdf",
-   "posti": 58,
-   "annunci": 58,
-   "nuove_14_giorni": 12,
+   "posti": 57,
+   "annunci": 57,
+   "nuove_14_giorni": 13,
    "nuove": [
+    {
+     "title": "Principal Piping Engineer",
+     "company": "McDermott",
+     "where": "United Kingdom · Chiswick",
+     "visto": "2026-12-17"
+    },
     {
      "title": "Piping Engineering Designer II",
      "company": "Wood",
@@ -73,90 +79,84 @@
      "company": "McDermott",
      "where": "India · Chennai",
      "visto": "2026-12-14"
-    },
-    {
-     "title": "TPE V - Principal Pipeline Engineer",
-     "company": "Wood",
-     "where": "Saudi Arabia · Khobar",
-     "visto": "2026-12-14"
     }
    ]
   },
   "electrical": {
    "nome": "Electrical & instrument",
    "url": "https://epcradar.com/pdf/1565e0/electrical.pdf",
-   "posti": 150,
-   "annunci": 150,
-   "nuove_14_giorni": 35,
+   "posti": 159,
+   "annunci": 159,
+   "nuove_14_giorni": 39,
    "nuove": [
     {
-     "title": "Senior Instrumentation & Controls Engineer",
-     "company": "Wood",
-     "where": "Canada · Edmonton",
-     "visto": "2026-12-16"
+     "title": "Electrical Superintendent [To be defined]",
+     "company": "Saipem (GPS AG)",
+     "where": "Angola",
+     "visto": "2026-12-17"
     },
     {
-     "title": "Instrument Technician",
-     "company": "SBM Offshore",
-     "where": "Guyana · Georgetown",
-     "visto": "2026-12-16"
+     "title": "Instrument Superintendent [To be defined]",
+     "company": "Saipem (GPS AG)",
+     "where": "Angola",
+     "visto": "2026-12-17"
     },
     {
-     "title": "Electrical Supervisor-ISBL",
-     "company": "Wood",
-     "where": "Thailand · Si Racha",
-     "visto": "2026-12-16"
+     "title": "Instrument Supervisor [To be defined]",
+     "company": "Saipem (GPS AG)",
+     "where": "Angola",
+     "visto": "2026-12-17"
     },
     {
-     "title": "Instrument Technician (closes 21 Dec)",
-     "company": "Wood",
-     "where": "United Kingdom · Offshore",
-     "visto": "2026-12-15"
+     "title": "Electrical Engineer",
+     "company": "McDermott",
+     "where": "Netherlands · The Hague",
+     "visto": "2026-12-17"
     },
     {
-     "title": "Senior / Lead Electrical Engineer",
-     "company": "Wood",
-     "where": "Canada · Calgary",
-     "visto": "2026-12-14"
+     "title": "Electrical Planner",
+     "company": "QatarEnergy LNG",
+     "where": "Qatar · Ras Laffan 2 South",
+     "visto": "2026-12-17"
     }
    ]
   },
   "mechanical": {
    "nome": "Mechanical & HVAC",
    "url": "https://epcradar.com/pdf/1565e0/mechanical.pdf",
-   "posti": 160,
-   "annunci": 160,
-   "nuove_14_giorni": 31,
+   "posti": 171,
+   "annunci": 171,
+   "nuove_14_giorni": 39,
    "nuove": [
     {
-     "title": "Assembly & Test Technician",
-     "company": "TechnipFMC",
-     "where": "Malaysia · Gelang Patah",
-     "visto": "2026-12-16"
+     "title": "Condition Monitoring Technician",
+     "company": "Wood",
+     "where": "Australia · Lytton",
+     "visto": "2026-12-18"
     },
     {
-     "title": "Associate Mechanical Engineer",
-     "company": "McDermott",
-     "where": "United Arab Emirates · Dubai",
-     "visto": "2026-12-16"
+     "title": "Maintenance Technician",
+     "company": "SBM Offshore",
+     "where": "Angola · Luanda",
+     "visto": "2026-12-17"
     },
     {
-     "title": "Blaster and Painter",
-     "company": "TechnipFMC",
-     "where": "United Arab Emirates · Abu Dhabi",
-     "visto": "2026-12-16"
+     "title": "Mechanical Superintendent [To be defined]",
+     "company": "Saipem (GPS AG)",
+     "where": "Angola",
+     "visto": "2026-12-17"
     },
     {
-     "title": "Mechanic Technician I",
-     "company": "Halliburton",
-     "where": "Azerbaijan · Baku",
-     "visto": "2026-12-15"
+     "title": "Rotating Equipment Supervisor [To be defined]",
+     "company": "Saipem (GPS AG)",
+     "where": "Angola",
+     "visto": "2026-12-17"
     },
     {
-     "title": "Construction Mechanical Completion Engineer",
-     "company": "Tecnimont (MAIRE) / MET T&S",
-     "where": "Argentina · Bahia Blanca, Buenos Aires",
-     "visto": "2026-12-14"
+     "title": "Offshore Mechanical Technician",
+     "company": "Wood",
+     "where": "Equatorial Guinea · Malabo",
+     "visto": "2026-12-17"
     }
    ]
   },
@@ -165,24 +165,24 @@
    "url": "https://epcradar.com/pdf/1565e0/qaqc.pdf",
    "posti": 65,
    "annunci": 65,
-   "nuove_14_giorni": 11,
+   "nuove_14_giorni": 8,
    "nuove": [
+    {
+     "title": "Construction Quality Welding Inspector",
+     "company": "SBM Offshore",
+     "where": "China · Tianjin",
+     "visto": "2026-12-17"
+    },
     {
      "title": "Senior Quality Inspector",
      "company": "McDermott",
-     "where": "Sweden · Boden",
-     "visto": "2026-12-16"
+     "where": "Germany · Büttel",
+     "visto": "2026-12-17"
     },
     {
      "title": "QA / QC Lead",
      "company": "Wood",
      "where": "Australia · Lytton",
-     "visto": "2026-12-15"
-    },
-    {
-     "title": "Site Quality Manager (closes 17 Dec)",
-     "company": "Technip Energies",
-     "where": "India · Noida",
      "visto": "2026-12-15"
     },
     {
@@ -202,10 +202,16 @@
   "hse": {
    "nome": "HSE & safety",
    "url": "https://epcradar.com/pdf/1565e0/hse.pdf",
-   "posti": 63,
-   "annunci": 63,
-   "nuove_14_giorni": 20,
+   "posti": 64,
+   "annunci": 64,
+   "nuove_14_giorni": 22,
    "nuove": [
+    {
+     "title": "HSE Engineer \\ Manager",
+     "company": "L&T",
+     "where": "India · AMN Tower, Powai",
+     "visto": "2026-12-17"
+    },
     {
      "title": "Health Safety Environment Engineer",
      "company": "SAMSUNG E&A Saudi Arabia",
@@ -227,12 +233,6 @@
     {
      "title": "HSE Officer",
      "company": "L&T",
-     "where": "Saudi Arabia",
-     "visto": "2026-12-16"
-    },
-    {
-     "title": "HSE Specialist (closes 17 Dec)",
-     "company": "Wood",
      "where": "Saudi Arabia",
      "visto": "2026-12-16"
     }
@@ -280,164 +280,164 @@
   "scaffolding": {
    "nome": "Scaffolding",
    "url": "https://epcradar.com/pdf/1565e0/scaffolding.pdf",
-   "posti": 10,
-   "annunci": 10,
+   "posti": 9,
+   "annunci": 9,
    "nuove_14_giorni": 0,
    "nuove": []
   },
   "commissioning": {
    "nome": "Commissioning & operations",
    "url": "https://epcradar.com/pdf/1565e0/commissioning.pdf",
-   "posti": 153,
-   "annunci": 153,
-   "nuove_14_giorni": 44,
+   "posti": 160,
+   "annunci": 160,
+   "nuove_14_giorni": 48,
    "nuove": [
     {
-     "title": "Commissioning Engineer",
-     "company": "SBM Offshore",
-     "where": "China · Qidong",
-     "visto": "2026-12-16"
-    },
-    {
-     "title": "Production Engineer (Fixed Term Contract)",
-     "company": "McDermott",
-     "where": "Indonesia · Batam",
-     "visto": "2026-12-16"
-    },
-    {
-     "title": "Field Professional, II",
+     "title": "PS01-ESG-Operator Asst I-Sand Control",
      "company": "Halliburton",
-     "where": "Malaysia · Kemaman",
-     "visto": "2026-12-16"
+     "where": "Trinidad and Tobago · San Fernando",
+     "visto": "2026-12-18"
     },
     {
-     "title": "Operator Asst I-Cementing",
+     "title": "PS03-ESG-Svc Operator I-Sand Control",
      "company": "Halliburton",
-     "where": "Saudi Arabia · Khobar",
-     "visto": "2026-12-16"
+     "where": "Trinidad and Tobago · San Fernando",
+     "visto": "2026-12-18"
     },
     {
-     "title": "Well Service Operator I-PM",
+     "title": "Instrument Commissioning Engineer",
+     "company": "L&T",
+     "where": "Saudi Arabia",
+     "visto": "2026-12-17"
+    },
+    {
+     "title": "Subsea Services Operator - Testing and Subsea",
      "company": "Halliburton",
-     "where": "Saudi Arabia · Khobar",
-     "visto": "2026-12-16"
+     "where": "Suriname · Domburg",
+     "visto": "2026-12-17"
+    },
+    {
+     "title": "Surface Well Testing Operator - Testing and Subsea",
+     "company": "Halliburton",
+     "where": "Suriname · Domburg",
+     "visto": "2026-12-17"
     }
    ]
   },
   "supervision": {
    "nome": "Supervisors & foremen",
    "url": "https://epcradar.com/pdf/1565e0/supervision.pdf",
-   "posti": 181,
-   "annunci": 173,
-   "nuove_14_giorni": 52,
+   "posti": 190,
+   "annunci": 182,
+   "nuove_14_giorni": 61,
    "nuove": [
     {
-     "title": "Construction Preservation Superintendent",
-     "company": "SBM Offshore",
-     "where": "China · Tianjin",
-     "visto": "2026-12-16"
-    },
-    {
-     "title": "Rigging Foreman [Whiptail]",
+     "title": "Electrical Superintendent [To be defined]",
      "company": "Saipem (GPS AG)",
-     "where": "Guyana",
-     "visto": "2026-12-16"
+     "where": "Angola",
+     "visto": "2026-12-17"
     },
     {
-     "title": "Service Supervisor III- Coiled Tubing",
-     "company": "Halliburton",
-     "where": "India · Barmer",
-     "visto": "2026-12-16"
-    },
-    {
-     "title": "Process Supervisor [FPSO Baleine]",
+     "title": "Engine Room Supervisor [FPSO Kaombo North]",
      "company": "Saipem (GPS AG)",
-     "where": "Ivory Coast",
-     "visto": "2026-12-16"
+     "where": "Angola",
+     "visto": "2026-12-17"
     },
     {
-     "title": "Reforma, Chiapas, Mexico - Supervisor de Slickline - Wireline and Perforating",
-     "company": "Halliburton",
-     "where": "Mexico · Reforma",
-     "visto": "2026-12-16"
+     "title": "Instrument Superintendent [To be defined]",
+     "company": "Saipem (GPS AG)",
+     "where": "Angola",
+     "visto": "2026-12-17"
+    },
+    {
+     "title": "Instrument Supervisor [To be defined]",
+     "company": "Saipem (GPS AG)",
+     "where": "Angola",
+     "visto": "2026-12-17"
+    },
+    {
+     "title": "Mechanical Superintendent [To be defined]",
+     "company": "Saipem (GPS AG)",
+     "where": "Angola",
+     "visto": "2026-12-17"
     }
    ]
   },
   "engineering": {
    "nome": "Engineers & design",
    "url": "https://epcradar.com/pdf/1565e0/engineering.pdf",
-   "posti": 476,
-   "annunci": 476,
+   "posti": 486,
+   "annunci": 486,
    "nuove_14_giorni": 126,
    "nuove": [
     {
-     "title": "Construction Engineer (closes 21 Dec)",
-     "company": "NMDC Energy",
-     "where": "United Arab Emirates · Abu Dhabi",
+     "title": "HSE Engineer \\ Manager",
+     "company": "L&T",
+     "where": "India · AMN Tower, Powai",
      "visto": "2026-12-17"
     },
     {
-     "title": "Health Safety Environment Engineer",
-     "company": "SAMSUNG E&A Saudi Arabia",
-     "where": "Jubail",
-     "visto": "2026-12-16"
+     "title": "Senior Project Engineer",
+     "company": "McDermott",
+     "where": "Italy · Milan",
+     "visto": "2026-12-17"
     },
     {
-     "title": "Project Engineer - All Levels",
-     "company": "Subsea7",
-     "where": "Canada · St. John’s",
-     "visto": "2026-12-16"
+     "title": "Electrical Engineer",
+     "company": "McDermott",
+     "where": "Netherlands · The Hague",
+     "visto": "2026-12-17"
     },
     {
-     "title": "Senior Instrumentation & Controls Engineer",
+     "title": "Instrument Commissioning Engineer",
+     "company": "L&T",
+     "where": "Saudi Arabia",
+     "visto": "2026-12-17"
+    },
+    {
+     "title": "Instrumentation & Controls Engineer",
      "company": "Wood",
-     "where": "Canada · Edmonton",
-     "visto": "2026-12-16"
-    },
-    {
-     "title": "Commissioning Engineer",
-     "company": "SBM Offshore",
-     "where": "China · Qidong",
-     "visto": "2026-12-16"
+     "where": "South Africa · Gauteng",
+     "visto": "2026-12-17"
     }
    ]
   },
   "office": {
    "nome": "Procurement, planning & admin",
    "url": "https://epcradar.com/pdf/1565e0/office.pdf",
-   "posti": 138,
-   "annunci": 138,
-   "nuove_14_giorni": 55,
+   "posti": 145,
+   "annunci": 145,
+   "nuove_14_giorni": 58,
    "nuove": [
     {
-     "title": "Integrated Maintenance Planner Scheduler",
-     "company": "Wood",
-     "where": "Australia · Lytton",
+     "title": "HSE Engineer \\ Manager",
+     "company": "L&T",
+     "where": "India · AMN Tower, Powai",
      "visto": "2026-12-17"
     },
     {
-     "title": "Contract Management - Commercial Phase",
-     "company": "Saipem",
-     "where": "Abu Dhabi",
-     "visto": "2026-12-16"
+     "title": "Electrical Planner",
+     "company": "QatarEnergy LNG",
+     "where": "Qatar · Ras Laffan 2 South",
+     "visto": "2026-12-17"
+    },
+    {
+     "title": "Deputy Construction Manager",
+     "company": "Samsung E&A",
+     "where": "Saudi Arabia · Al Jubail",
+     "visto": "2026-12-17"
+    },
+    {
+     "title": "Manager Construction (OnsCon)",
+     "company": "McDermott",
+     "where": "United Arab Emirates · Dubai",
+     "visto": "2026-12-17"
     },
     {
      "title": "Document Controller",
-     "company": "SBM Offshore",
-     "where": "China · Qidong",
-     "visto": "2026-12-16"
-    },
-    {
-     "title": "HSE Manager",
-     "company": "L&T",
-     "where": "India · AMN Tower, Powai",
-     "visto": "2026-12-16"
-    },
-    {
-     "title": "Manager HSE",
-     "company": "L&T",
-     "where": "India · AMN Tower, Powai",
-     "visto": "2026-12-16"
+     "company": "Samsung E&A",
+     "where": "United Arab Emirates · Al Ruwais",
+     "visto": "2026-12-17"
     }
    ]
   },
