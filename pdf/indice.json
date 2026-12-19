@@ -1,5 +1,5 @@
 {
- "checked": "18 Dec 2026",
+ "checked": "19 Dec 2026",
  "codice": "1565e0",
  "valido_dal": "2026-12-17",
  "scade": "2026-12-30",
@@ -48,8 +48,14 @@
    "url": "https://epcradar.com/pdf/1565e0/piping.pdf",
    "posti": 57,
    "annunci": 57,
-   "nuove_14_giorni": 13,
+   "nuove_14_giorni": 15,
    "nuove": [
+    {
+     "title": "Lead Piping Material Engineer - Piping and CAD (closes 30 Dec)",
+     "company": "Technip Energies",
+     "where": "India · Mumbai",
+     "visto": "2026-12-18"
+    },
     {
      "title": "Principal Piping Engineer",
      "company": "McDermott",
@@ -73,21 +79,15 @@
      "company": "McDermott",
      "where": "India · Chennai",
      "visto": "2026-12-15"
-    },
-    {
-     "title": "Senior Principal Piping Engineer",
-     "company": "McDermott",
-     "where": "India · Chennai",
-     "visto": "2026-12-14"
     }
    ]
   },
   "electrical": {
    "nome": "Electrical & instrument",
    "url": "https://epcradar.com/pdf/1565e0/electrical.pdf",
-   "posti": 159,
-   "annunci": 159,
-   "nuove_14_giorni": 39,
+   "posti": 161,
+   "annunci": 161,
+   "nuove_14_giorni": 37,
    "nuove": [
     {
      "title": "Electrical Superintendent [To be defined]",
@@ -124,9 +124,9 @@
   "mechanical": {
    "nome": "Mechanical & HVAC",
    "url": "https://epcradar.com/pdf/1565e0/mechanical.pdf",
-   "posti": 171,
-   "annunci": 171,
-   "nuove_14_giorni": 39,
+   "posti": 177,
+   "annunci": 177,
+   "nuove_14_giorni": 41,
    "nuove": [
     {
      "title": "Condition Monitoring Technician",
@@ -135,36 +135,36 @@
      "visto": "2026-12-18"
     },
     {
-     "title": "Maintenance Technician",
+     "title": "Commissioning Mechanical Supervisor",
      "company": "SBM Offshore",
-     "where": "Angola · Luanda",
-     "visto": "2026-12-17"
+     "where": "China · Qidong",
+     "visto": "2026-12-18"
     },
     {
-     "title": "Mechanical Superintendent [To be defined]",
-     "company": "Saipem (GPS AG)",
-     "where": "Angola",
-     "visto": "2026-12-17"
+     "title": "Mechanical Equipment Engineer",
+     "company": "SBM Offshore",
+     "where": "China · Qidong",
+     "visto": "2026-12-18"
     },
     {
-     "title": "Rotating Equipment Supervisor [To be defined]",
-     "company": "Saipem (GPS AG)",
-     "where": "Angola",
-     "visto": "2026-12-17"
+     "title": "Senior HVAC Engineer",
+     "company": "SBM Offshore",
+     "where": "China · Shanghai",
+     "visto": "2026-12-18"
     },
     {
-     "title": "Offshore Mechanical Technician",
+     "title": "TPE V- Principal Mechanical Engineer",
      "company": "Wood",
-     "where": "Equatorial Guinea · Malabo",
-     "visto": "2026-12-17"
+     "where": "Saudi Arabia",
+     "visto": "2026-12-18"
     }
    ]
   },
   "qaqc": {
    "nome": "QA/QC & inspection",
    "url": "https://epcradar.com/pdf/1565e0/qaqc.pdf",
-   "posti": 65,
-   "annunci": 65,
+   "posti": 63,
+   "annunci": 63,
    "nuove_14_giorni": 8,
    "nuove": [
     {
@@ -202,39 +202,39 @@
   "hse": {
    "nome": "HSE & safety",
    "url": "https://epcradar.com/pdf/1565e0/hse.pdf",
-   "posti": 64,
-   "annunci": 64,
-   "nuove_14_giorni": 22,
+   "posti": 66,
+   "annunci": 66,
+   "nuove_14_giorni": 24,
    "nuove": [
+    {
+     "title": "Process Safety Engineer",
+     "company": "SBM Offshore",
+     "where": "Guyana · Georgetown",
+     "visto": "2026-12-18"
+    },
+    {
+     "title": "HSE Process Safety Analyst",
+     "company": "Chevron",
+     "where": "Venezuela · Maracaibo, Zulia",
+     "visto": "2026-12-18"
+    },
+    {
+     "title": "Specialist, O&M HSE",
+     "company": "Chevron",
+     "where": "Venezuela · Maracaibo, Zulia",
+     "visto": "2026-12-18"
+    },
+    {
+     "title": "Senior Manager, HSE - Environment - Australia",
+     "company": "Chevron",
+     "where": "Australia · Perth, Western Australia",
+     "visto": "2026-12-17"
+    },
     {
      "title": "HSE Engineer \\ Manager",
      "company": "L&T",
      "where": "India · AMN Tower, Powai",
      "visto": "2026-12-17"
-    },
-    {
-     "title": "Health Safety Environment Engineer",
-     "company": "SAMSUNG E&A Saudi Arabia",
-     "where": "Jubail",
-     "visto": "2026-12-16"
-    },
-    {
-     "title": "HSE Manager",
-     "company": "L&T",
-     "where": "India · AMN Tower, Powai",
-     "visto": "2026-12-16"
-    },
-    {
-     "title": "Manager HSE",
-     "company": "L&T",
-     "where": "India · AMN Tower, Powai",
-     "visto": "2026-12-16"
-    },
-    {
-     "title": "HSE Officer",
-     "company": "L&T",
-     "where": "Saudi Arabia",
-     "visto": "2026-12-16"
     }
    ]
   },
@@ -288,127 +288,145 @@
   "commissioning": {
    "nome": "Commissioning & operations",
    "url": "https://epcradar.com/pdf/1565e0/commissioning.pdf",
-   "posti": 160,
-   "annunci": 160,
-   "nuove_14_giorni": 48,
+   "posti": 158,
+   "annunci": 158,
+   "nuove_14_giorni": 46,
    "nuove": [
+    {
+     "title": "Commissioning ICSS Supervisor",
+     "company": "SBM Offshore",
+     "where": "China · Qidong",
+     "visto": "2026-12-18"
+    },
+    {
+     "title": "Commissioning Mechanical Supervisor",
+     "company": "SBM Offshore",
+     "where": "China · Qidong",
+     "visto": "2026-12-18"
+    },
+    {
+     "title": "Associate Commissioning Engineer (Fixed Term Contract)",
+     "company": "McDermott",
+     "where": "India · Gurgaon",
+     "visto": "2026-12-18"
+    },
+    {
+     "title": "Senior Commissioning Engineer (Fixed Term Contract)",
+     "company": "McDermott",
+     "where": "Indonesia · Batam",
+     "visto": "2026-12-18"
+    },
     {
      "title": "PS01-ESG-Operator Asst I-Sand Control",
      "company": "Halliburton",
      "where": "Trinidad and Tobago · San Fernando",
      "visto": "2026-12-18"
-    },
-    {
-     "title": "PS03-ESG-Svc Operator I-Sand Control",
-     "company": "Halliburton",
-     "where": "Trinidad and Tobago · San Fernando",
-     "visto": "2026-12-18"
-    },
-    {
-     "title": "Instrument Commissioning Engineer",
-     "company": "L&T",
-     "where": "Saudi Arabia",
-     "visto": "2026-12-17"
-    },
-    {
-     "title": "Subsea Services Operator - Testing and Subsea",
-     "company": "Halliburton",
-     "where": "Suriname · Domburg",
-     "visto": "2026-12-17"
-    },
-    {
-     "title": "Surface Well Testing Operator - Testing and Subsea",
-     "company": "Halliburton",
-     "where": "Suriname · Domburg",
-     "visto": "2026-12-17"
     }
    ]
   },
   "supervision": {
    "nome": "Supervisors & foremen",
    "url": "https://epcradar.com/pdf/1565e0/supervision.pdf",
-   "posti": 190,
-   "annunci": 182,
-   "nuove_14_giorni": 61,
+   "posti": 195,
+   "annunci": 187,
+   "nuove_14_giorni": 65,
    "nuove": [
     {
-     "title": "Electrical Superintendent [To be defined]",
-     "company": "Saipem (GPS AG)",
-     "where": "Angola",
-     "visto": "2026-12-17"
+     "title": "Shutdown Superintendent, Moranbah",
+     "company": "Wood",
+     "where": "Australia · Moranbah",
+     "visto": "2026-12-18"
     },
     {
-     "title": "Engine Room Supervisor [FPSO Kaombo North]",
-     "company": "Saipem (GPS AG)",
-     "where": "Angola",
-     "visto": "2026-12-17"
+     "title": "Superintendent Construction (OnsCon) Night Shift",
+     "company": "McDermott",
+     "where": "Canada · Squamish",
+     "visto": "2026-12-18"
     },
     {
-     "title": "Instrument Superintendent [To be defined]",
-     "company": "Saipem (GPS AG)",
-     "where": "Angola",
-     "visto": "2026-12-17"
+     "title": "Commissioning ICSS Supervisor",
+     "company": "SBM Offshore",
+     "where": "China · Qidong",
+     "visto": "2026-12-18"
     },
     {
-     "title": "Instrument Supervisor [To be defined]",
-     "company": "Saipem (GPS AG)",
-     "where": "Angola",
-     "visto": "2026-12-17"
+     "title": "Commissioning Mechanical Supervisor",
+     "company": "SBM Offshore",
+     "where": "China · Qidong",
+     "visto": "2026-12-18"
     },
     {
-     "title": "Mechanical Superintendent [To be defined]",
-     "company": "Saipem (GPS AG)",
-     "where": "Angola",
-     "visto": "2026-12-17"
+     "title": "Shutdown Team Lead (C)",
+     "company": "SBM Offshore",
+     "where": "Netherlands · Rotterdam Office",
+     "visto": "2026-12-18"
     }
    ]
   },
   "engineering": {
    "nome": "Engineers & design",
    "url": "https://epcradar.com/pdf/1565e0/engineering.pdf",
-   "posti": 486,
-   "annunci": 486,
-   "nuove_14_giorni": 126,
+   "posti": 501,
+   "annunci": 501,
+   "nuove_14_giorni": 141,
    "nuove": [
     {
-     "title": "HSE Engineer \\ Manager",
-     "company": "L&T",
-     "where": "India · AMN Tower, Powai",
-     "visto": "2026-12-17"
-    },
-    {
-     "title": "Senior Project Engineer",
-     "company": "McDermott",
-     "where": "Italy · Milan",
-     "visto": "2026-12-17"
-    },
-    {
-     "title": "Electrical Engineer",
-     "company": "McDermott",
-     "where": "Netherlands · The Hague",
-     "visto": "2026-12-17"
-    },
-    {
-     "title": "Instrument Commissioning Engineer",
-     "company": "L&T",
-     "where": "Saudi Arabia",
-     "visto": "2026-12-17"
-    },
-    {
-     "title": "Instrumentation & Controls Engineer",
+     "title": "Package Engineer / Project Engineer",
      "company": "Wood",
-     "where": "South Africa · Gauteng",
-     "visto": "2026-12-17"
+     "where": "Canada · Calgary",
+     "visto": "2026-12-18"
+    },
+    {
+     "title": "Project Engineer",
+     "company": "Wood",
+     "where": "Canada · Calgary",
+     "visto": "2026-12-18"
+    },
+    {
+     "title": "Mechanical Equipment Engineer",
+     "company": "SBM Offshore",
+     "where": "China · Qidong",
+     "visto": "2026-12-18"
+    },
+    {
+     "title": "Senior HVAC Engineer",
+     "company": "SBM Offshore",
+     "where": "China · Shanghai",
+     "visto": "2026-12-18"
+    },
+    {
+     "title": "Lead Process Engineer – Gas Processing",
+     "company": "Shell",
+     "where": "Egypt · Cairo - New Maadi",
+     "visto": "2026-12-18"
     }
    ]
   },
   "office": {
    "nome": "Procurement, planning & admin",
    "url": "https://epcradar.com/pdf/1565e0/office.pdf",
-   "posti": 145,
-   "annunci": 145,
-   "nuove_14_giorni": 58,
+   "posti": 146,
+   "annunci": 146,
+   "nuove_14_giorni": 60,
    "nuove": [
+    {
+     "title": "Associate Commissioning Engineer (Fixed Term Contract)",
+     "company": "McDermott",
+     "where": "India · Gurgaon",
+     "visto": "2026-12-18"
+    },
+    {
+     "title": "Senior Commissioning Engineer (Fixed Term Contract)",
+     "company": "McDermott",
+     "where": "Indonesia · Batam",
+     "visto": "2026-12-18"
+    },
+    {
+     "title": "Senior Manager, HSE - Environment - Australia",
+     "company": "Chevron",
+     "where": "Australia · Perth, Western Australia",
+     "visto": "2026-12-17"
+    },
     {
      "title": "HSE Engineer \\ Manager",
      "company": "L&T",
@@ -419,24 +437,6 @@
      "title": "Electrical Planner",
      "company": "QatarEnergy LNG",
      "where": "Qatar · Ras Laffan 2 South",
-     "visto": "2026-12-17"
-    },
-    {
-     "title": "Deputy Construction Manager",
-     "company": "Samsung E&A",
-     "where": "Saudi Arabia · Al Jubail",
-     "visto": "2026-12-17"
-    },
-    {
-     "title": "Manager Construction (OnsCon)",
-     "company": "McDermott",
-     "where": "United Arab Emirates · Dubai",
-     "visto": "2026-12-17"
-    },
-    {
-     "title": "Document Controller",
-     "company": "Samsung E&A",
-     "where": "United Arab Emirates · Al Ruwais",
      "visto": "2026-12-17"
     }
    ]
