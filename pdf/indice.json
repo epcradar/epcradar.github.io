@@ -1,5 +1,5 @@
 {
- "checked": "23 Dec 2026",
+ "checked": "24 Dec 2026",
  "codice": "1565e0",
  "valido_dal": "2026-12-17",
  "scade": "2026-12-30",
@@ -7,9 +7,9 @@
   "welding": {
    "nome": "Welding, fabrication & NDT",
    "url": "https://epcradar.com/pdf/1565e0/welding.pdf",
-   "posti": 60,
-   "annunci": 60,
-   "nuove_14_giorni": 14,
+   "posti": 62,
+   "annunci": 62,
+   "nuove_14_giorni": 12,
    "nuove": [
     {
      "title": "NDT Technician II",
@@ -46,14 +46,26 @@
   "piping": {
    "nome": "Piping",
    "url": "https://epcradar.com/pdf/1565e0/piping.pdf",
-   "posti": 80,
-   "annunci": 80,
-   "nuove_14_giorni": 21,
+   "posti": 82,
+   "annunci": 82,
+   "nuove_14_giorni": 16,
    "nuove": [
     {
-     "title": "Construction Piping Superintendent 1",
+     "title": "Construction Piping Superintendent",
      "company": "SBM Offshore",
-     "where": "China · Zhuhai",
+     "where": "China · Rushan, Weihai",
+     "visto": "2026-12-23"
+    },
+    {
+     "title": "Service Supervisor I-Pipeline/Process",
+     "company": "Halliburton",
+     "where": "Saudi Arabia · Khobar",
+     "visto": "2026-12-23"
+    },
+    {
+     "title": "Service Supervisor I-Pipeline/Process Svc",
+     "company": "Halliburton",
+     "where": "Saudi Arabia · Khobar",
      "visto": "2026-12-23"
     },
     {
@@ -67,28 +79,28 @@
      "company": "Worley",
      "where": "United Arab Emirates · Abu Dhabi City",
      "visto": "2026-12-21"
-    },
-    {
-     "title": "Lead Piping Material Engineer - Piping and CAD (closes 30 Dec)",
-     "company": "Technip Energies",
-     "where": "India · Mumbai",
-     "visto": "2026-12-18"
-    },
-    {
-     "title": "Principal Piping Engineer",
-     "company": "McDermott",
-     "where": "United Kingdom · Chiswick",
-     "visto": "2026-12-17"
     }
    ]
   },
   "electrical": {
    "nome": "Electrical & instrument",
    "url": "https://epcradar.com/pdf/1565e0/electrical.pdf",
-   "posti": 203,
-   "annunci": 203,
-   "nuove_14_giorni": 40,
+   "posti": 207,
+   "annunci": 207,
+   "nuove_14_giorni": 41,
    "nuove": [
+    {
+     "title": "Electrical Engineer Level II",
+     "company": "Worley",
+     "where": "Australia · Portland",
+     "visto": "2026-12-24"
+    },
+    {
+     "title": "Principal Instrumentation Engineer",
+     "company": "Worley",
+     "where": "Australia · Melbourne",
+     "visto": "2026-12-24"
+    },
     {
      "title": "Commissioning Instrumentation Superintendent",
      "company": "SBM Offshore",
@@ -96,42 +108,36 @@
      "visto": "2026-12-23"
     },
     {
-     "title": "Electrical Engineer I",
+     "title": "Telecom Engineer (For Pooling)",
+     "company": "Fluor",
+     "where": "Philippines · Muntinlupa",
+     "visto": "2026-12-23"
+    },
+    {
+     "title": "Senior Construction Supervisor – Electrical",
      "company": "Worley",
-     "where": "India · Navi Mumbai",
-     "visto": "2026-12-22"
-    },
-    {
-     "title": "Instrument & Control Technician",
-     "company": "Chevron",
-     "where": "Israel · Leviathan Platform Lpp",
-     "visto": "2026-12-22"
-    },
-    {
-     "title": "QC Inspector - Instrumentation",
-     "company": "Samsung E&A",
-     "where": "United Arab Emirates · Al Ruwais",
-     "visto": "2026-12-22"
-    },
-    {
-     "title": "Journeyman Electrician",
-     "company": "NOV",
-     "where": "Canada · Leduc",
-     "visto": "2026-12-21"
+     "where": "United Arab Emirates · Abu Dhabi City",
+     "visto": "2026-12-23"
     }
    ]
   },
   "mechanical": {
    "nome": "Mechanical & HVAC",
    "url": "https://epcradar.com/pdf/1565e0/mechanical.pdf",
-   "posti": 220,
-   "annunci": 220,
-   "nuove_14_giorni": 42,
+   "posti": 211,
+   "annunci": 211,
+   "nuove_14_giorni": 38,
    "nuove": [
     {
      "title": "Commissioning Mechanical Superintendent",
      "company": "SBM Offshore",
      "where": "China · Qidong",
+     "visto": "2026-12-23"
+    },
+    {
+     "title": "Workshop Technician - Electronics",
+     "company": "Boskalis",
+     "where": "United Kingdom · Great Yarmouth",
      "visto": "2026-12-23"
     },
     {
@@ -151,26 +157,20 @@
      "company": "Worley",
      "where": "United Arab Emirates · Abu Dhabi City",
      "visto": "2026-12-21"
-    },
-    {
-     "title": "Condition Monitoring Technician",
-     "company": "Wood",
-     "where": "Australia · Lytton",
-     "visto": "2026-12-18"
     }
    ]
   },
   "qaqc": {
    "nome": "QA/QC & inspection",
    "url": "https://epcradar.com/pdf/1565e0/qaqc.pdf",
-   "posti": 80,
-   "annunci": 80,
-   "nuove_14_giorni": 15,
+   "posti": 79,
+   "annunci": 79,
+   "nuove_14_giorni": 14,
    "nuove": [
     {
-     "title": "Construction Quality Explosive Environment Lead Inspector 1",
-     "company": "SBM Offshore",
-     "where": "China · Rushan, Weihai",
+     "title": "Inspector de Calidad",
+     "company": "NOV",
+     "where": "Mexico · Veracruz",
      "visto": "2026-12-23"
     },
     {
@@ -202,15 +202,27 @@
   "hse": {
    "nome": "HSE & safety",
    "url": "https://epcradar.com/pdf/1565e0/hse.pdf",
-   "posti": 75,
-   "annunci": 75,
-   "nuove_14_giorni": 19,
+   "posti": 78,
+   "annunci": 78,
+   "nuove_14_giorni": 21,
    "nuove": [
+    {
+     "title": "HSE Specialist I",
+     "company": "Worley",
+     "where": "India · Vadodara",
+     "visto": "2026-12-23"
+    },
     {
      "title": "Senior Engineer, Technical HSE",
      "company": "Worley",
      "where": "United Arab Emirates · Abu Dhabi City",
      "visto": "2026-12-22"
+    },
+    {
+     "title": "HSE Field Specialist",
+     "company": "Chevron",
+     "where": "Argentina · Neuquen, Neuquen",
+     "visto": "2026-12-21"
     },
     {
      "title": "Process Safety Engineer",
@@ -223,26 +235,14 @@
      "company": "Chevron",
      "where": "Venezuela · Maracaibo, Zulia",
      "visto": "2026-12-18"
-    },
-    {
-     "title": "Specialist, O&M HSE",
-     "company": "Chevron",
-     "where": "Venezuela · Maracaibo, Zulia",
-     "visto": "2026-12-18"
-    },
-    {
-     "title": "Senior Manager, HSE - Environment - Australia",
-     "company": "Chevron",
-     "where": "Australia · Perth, Western Australia",
-     "visto": "2026-12-17"
     }
    ]
   },
   "rigging": {
    "nome": "Rigging & lifting",
    "url": "https://epcradar.com/pdf/1565e0/rigging.pdf",
-   "posti": 22,
-   "annunci": 22,
+   "posti": 25,
+   "annunci": 25,
    "nuove_14_giorni": 3,
    "nuove": [
     {
@@ -268,16 +268,23 @@
   "scaffolding": {
    "nome": "Scaffolding",
    "url": "https://epcradar.com/pdf/1565e0/scaffolding.pdf",
-   "posti": 8,
-   "annunci": 8,
-   "nuove_14_giorni": 0,
-   "nuove": []
+   "posti": 9,
+   "annunci": 9,
+   "nuove_14_giorni": 1,
+   "nuove": [
+    {
+     "title": "Scaffolder (Fab)",
+     "company": "McDermott",
+     "where": "Indonesia · Batam",
+     "visto": "2026-12-24"
+    }
+   ]
   },
   "commissioning": {
    "nome": "Commissioning & operations",
    "url": "https://epcradar.com/pdf/1565e0/commissioning.pdf",
-   "posti": 185,
-   "annunci": 185,
+   "posti": 181,
+   "annunci": 181,
    "nuove_14_giorni": 58,
    "nuove": [
     {
@@ -299,15 +306,15 @@
      "visto": "2026-12-23"
     },
     {
+     "title": "Field Professional- Directional Drilling- I/ II/ Senior",
+     "company": "Halliburton",
+     "where": "India · Mumbai",
+     "visto": "2026-12-23"
+    },
+    {
      "title": "Field Professional Logging & Perforating",
      "company": "Halliburton",
      "where": "Australia · Perth",
-     "visto": "2026-12-22"
-    },
-    {
-     "title": "Field Service Specialist - BOP Controls",
-     "company": "NOV",
-     "where": "Brazil · Macae",
      "visto": "2026-12-22"
     }
    ]
@@ -315,10 +322,16 @@
   "supervision": {
    "nome": "Supervisors & foremen",
    "url": "https://epcradar.com/pdf/1565e0/supervision.pdf",
-   "posti": 213,
-   "annunci": 205,
-   "nuove_14_giorni": 56,
+   "posti": 219,
+   "annunci": 211,
+   "nuove_14_giorni": 59,
    "nuove": [
+    {
+     "title": "Supervisor de Produção",
+     "company": "NOV",
+     "where": "Brazil · Sao Joao da Barra",
+     "visto": "2026-12-23"
+    },
     {
      "title": "Commissioning Instrumentation Superintendent",
      "company": "SBM Offshore",
@@ -332,21 +345,15 @@
      "visto": "2026-12-23"
     },
     {
-     "title": "Construction Piping Superintendent 1",
-     "company": "SBM Offshore",
-     "where": "China · Zhuhai",
-     "visto": "2026-12-23"
-    },
-    {
-     "title": "Construction Quality Explosive Environment Lead Inspector 1",
+     "title": "Construction Piping Superintendent",
      "company": "SBM Offshore",
      "where": "China · Rushan, Weihai",
      "visto": "2026-12-23"
     },
     {
-     "title": "Construction Structural Superintendent 1",
-     "company": "SBM Offshore",
-     "where": "China · Yantai",
+     "title": "Senior Technical Superintendent – Fleet Management",
+     "company": "Boskalis",
+     "where": "Netherlands · Papendrecht",
      "visto": "2026-12-23"
     }
    ]
@@ -354,10 +361,28 @@
   "engineering": {
    "nome": "Engineers & design",
    "url": "https://epcradar.com/pdf/1565e0/engineering.pdf",
-   "posti": 678,
-   "annunci": 678,
-   "nuove_14_giorni": 173,
+   "posti": 680,
+   "annunci": 680,
+   "nuove_14_giorni": 160,
    "nuove": [
+    {
+     "title": "Electrical Engineer Level II",
+     "company": "Worley",
+     "where": "Australia · Portland",
+     "visto": "2026-12-24"
+    },
+    {
+     "title": "Principal Instrumentation Engineer",
+     "company": "Worley",
+     "where": "Australia · Melbourne",
+     "visto": "2026-12-24"
+    },
+    {
+     "title": "Field Engineer III",
+     "company": "Worley",
+     "where": "India · Mumbai",
+     "visto": "2026-12-24"
+    },
     {
      "title": "Construction Engineer",
      "company": "SBM Offshore",
@@ -369,34 +394,34 @@
      "company": "SBM Offshore",
      "where": "China · Qidong",
      "visto": "2026-12-23"
-    },
-    {
-     "title": "Reliability Engineer",
-     "company": "OQ",
-     "where": "Oman · Duqm",
-     "visto": "2026-12-23"
-    },
-    {
-     "title": "Process Engineering Specialist - LNG & Helium",
-     "company": "QatarEnergy LNG",
-     "where": "Qatar · Ras Laffan 2 South",
-     "visto": "2026-12-23"
-    },
-    {
-     "title": "Quantity Surveyor",
-     "company": "Subsea7",
-     "where": "Azerbaijan · Baku",
-     "visto": "2026-12-22"
     }
    ]
   },
   "office": {
    "nome": "Procurement, planning & admin",
    "url": "https://epcradar.com/pdf/1565e0/office.pdf",
-   "posti": 177,
-   "annunci": 177,
-   "nuove_14_giorni": 54,
+   "posti": 184,
+   "annunci": 184,
+   "nuove_14_giorni": 53,
    "nuove": [
+    {
+     "title": "Senior Planner",
+     "company": "Subsea7",
+     "where": "Azerbaijan · Baku",
+     "visto": "2026-12-23"
+    },
+    {
+     "title": "Senior Project Planner / Project Planner",
+     "company": "Subsea7",
+     "where": "Canada · St. John’s",
+     "visto": "2026-12-23"
+    },
+    {
+     "title": "Construction Manager",
+     "company": "Wood",
+     "where": "United Kingdom · Aberdeen",
+     "visto": "2026-12-23"
+    },
     {
      "title": "Project Planner",
      "company": "Boskalis",
@@ -408,24 +433,6 @@
      "company": "Wood",
      "where": "Australia · Lytton",
      "visto": "2026-12-21"
-    },
-    {
-     "title": "Document Controller II",
-     "company": "Worley",
-     "where": "India · Vadodara",
-     "visto": "2026-12-21"
-    },
-    {
-     "title": "Planner/Scheduler II - Construction Site",
-     "company": "Worley",
-     "where": "India · Mumbai",
-     "visto": "2026-12-21"
-    },
-    {
-     "title": "Document Controller I",
-     "company": "Worley",
-     "where": "Oman · Muscat",
-     "visto": "2026-12-21"
     }
    ]
   },
@@ -434,18 +441,18 @@
    "url": "https://epcradar.com/pdf/1565e0/marine.pdf",
    "posti": 28,
    "annunci": 28,
-   "nuove_14_giorni": 7,
+   "nuove_14_giorni": 6,
    "nuove": [
-    {
-     "title": "Diver",
-     "company": "Worley",
-     "where": "Canada · Vancouver",
-     "visto": "2026-12-21"
-    },
     {
      "title": "Marine Acoustic Technician",
      "company": "Boskalis",
      "where": "United Kingdom · Great Yarmouth",
+     "visto": "2026-12-23"
+    },
+    {
+     "title": "Diver",
+     "company": "Worley",
+     "where": "Canada · Vancouver",
      "visto": "2026-12-21"
     },
     {
