@@ -1,5 +1,5 @@
 {
- "checked": "24 Dec 2026",
+ "checked": "25 Dec 2026",
  "codice": "1565e0",
  "valido_dal": "2026-12-17",
  "scade": "2026-12-30",
@@ -9,19 +9,19 @@
    "url": "https://epcradar.com/pdf/1565e0/welding.pdf",
    "posti": 62,
    "annunci": 62,
-   "nuove_14_giorni": 12,
+   "nuove_14_giorni": 11,
    "nuove": [
-    {
-     "title": "NDT Technician II",
-     "company": "Oceaneering",
-     "where": "Papua New Guinea",
-     "visto": "2026-12-22"
-    },
     {
      "title": "QC Inspector - Welding",
      "company": "Samsung E&A",
      "where": "United Arab Emirates · Al Ruwais",
      "visto": "2026-12-22"
+    },
+    {
+     "title": "NDT Technician II",
+     "company": "Oceaneering",
+     "where": "Papua New Guinea",
+     "visto": "2026-12-18"
     },
     {
      "title": "Construction Quality Welding Inspector",
@@ -46,10 +46,22 @@
   "piping": {
    "nome": "Piping",
    "url": "https://epcradar.com/pdf/1565e0/piping.pdf",
-   "posti": 82,
-   "annunci": 82,
-   "nuove_14_giorni": 16,
+   "posti": 81,
+   "annunci": 81,
+   "nuove_14_giorni": 18,
    "nuove": [
+    {
+     "title": "QC Inspector - Piping",
+     "company": "Samsung E&A",
+     "where": "United Arab Emirates · Al Ruwais",
+     "visto": "2026-12-24"
+    },
+    {
+     "title": "Senior Project Engineer (Pipelay Installation)",
+     "company": "Subsea7",
+     "where": "United Kingdom · London (Sutton)",
+     "visto": "2026-12-24"
+    },
     {
      "title": "Construction Piping Superintendent",
      "company": "SBM Offshore",
@@ -67,27 +79,15 @@
      "company": "Halliburton",
      "where": "Saudi Arabia · Khobar",
      "visto": "2026-12-23"
-    },
-    {
-     "title": "Piping Engineering Designer",
-     "company": "Wood",
-     "where": "Colombia · Cartagena",
-     "visto": "2026-12-22"
-    },
-    {
-     "title": "Superintendent Commissioning Engineer (Mechanical & Piping)",
-     "company": "Worley",
-     "where": "United Arab Emirates · Abu Dhabi City",
-     "visto": "2026-12-21"
     }
    ]
   },
   "electrical": {
    "nome": "Electrical & instrument",
    "url": "https://epcradar.com/pdf/1565e0/electrical.pdf",
-   "posti": 207,
-   "annunci": 207,
-   "nuove_14_giorni": 41,
+   "posti": 205,
+   "annunci": 205,
+   "nuove_14_giorni": 38,
    "nuove": [
     {
      "title": "Electrical Engineer Level II",
@@ -102,6 +102,12 @@
      "visto": "2026-12-24"
     },
     {
+     "title": "Senior Instrumentation Engineer",
+     "company": "Worley",
+     "where": "India · Navi Mumbai",
+     "visto": "2026-12-24"
+    },
+    {
      "title": "Commissioning Instrumentation Superintendent",
      "company": "SBM Offshore",
      "where": "China · Qidong",
@@ -112,22 +118,22 @@
      "company": "Fluor",
      "where": "Philippines · Muntinlupa",
      "visto": "2026-12-23"
-    },
-    {
-     "title": "Senior Construction Supervisor – Electrical",
-     "company": "Worley",
-     "where": "United Arab Emirates · Abu Dhabi City",
-     "visto": "2026-12-23"
     }
    ]
   },
   "mechanical": {
    "nome": "Mechanical & HVAC",
    "url": "https://epcradar.com/pdf/1565e0/mechanical.pdf",
-   "posti": 211,
-   "annunci": 211,
-   "nuove_14_giorni": 38,
+   "posti": 210,
+   "annunci": 210,
+   "nuove_14_giorni": 34,
    "nuove": [
+    {
+     "title": "Mechanical Engineer",
+     "company": "McDermott",
+     "where": "India · Gurgaon",
+     "visto": "2026-12-24"
+    },
     {
      "title": "Commissioning Mechanical Superintendent",
      "company": "SBM Offshore",
@@ -151,22 +157,22 @@
      "company": "Halliburton",
      "where": "Suriname · Domburg",
      "visto": "2026-12-22"
-    },
-    {
-     "title": "Superintendent Commissioning Engineer (Mechanical & Piping)",
-     "company": "Worley",
-     "where": "United Arab Emirates · Abu Dhabi City",
-     "visto": "2026-12-21"
     }
    ]
   },
   "qaqc": {
    "nome": "QA/QC & inspection",
    "url": "https://epcradar.com/pdf/1565e0/qaqc.pdf",
-   "posti": 79,
-   "annunci": 79,
+   "posti": 80,
+   "annunci": 80,
    "nuove_14_giorni": 14,
    "nuove": [
+    {
+     "title": "QC Inspector - Piping",
+     "company": "Samsung E&A",
+     "where": "United Arab Emirates · Al Ruwais",
+     "visto": "2026-12-24"
+    },
     {
      "title": "Inspector de Calidad",
      "company": "NOV",
@@ -190,12 +196,6 @@
      "company": "Samsung E&A",
      "where": "United Arab Emirates · Al Ruwais",
      "visto": "2026-12-22"
-    },
-    {
-     "title": "E2E Quality Supervisor - Packaging",
-     "company": "Shell",
-     "where": "India · Taloja",
-     "visto": "2026-12-21"
     }
    ]
   },
@@ -204,7 +204,7 @@
    "url": "https://epcradar.com/pdf/1565e0/hse.pdf",
    "posti": 78,
    "annunci": 78,
-   "nuove_14_giorni": 21,
+   "nuove_14_giorni": 18,
    "nuove": [
     {
      "title": "HSE Specialist I",
@@ -243,7 +243,7 @@
    "url": "https://epcradar.com/pdf/1565e0/rigging.pdf",
    "posti": 25,
    "annunci": 25,
-   "nuove_14_giorni": 3,
+   "nuove_14_giorni": 2,
    "nuove": [
     {
      "title": "Rigging Foreman [Whiptail]",
@@ -256,12 +256,6 @@
      "company": "Oceaneering",
      "where": "Angola · Cabinda",
      "visto": "2026-12-15"
-    },
-    {
-     "title": "Lifting Supervisor (closes 25 Dec)",
-     "company": "Wood",
-     "where": "United Arab Emirates · Abu Dhabi",
-     "visto": "2026-12-11"
     }
    ]
   },
@@ -283,49 +277,67 @@
   "commissioning": {
    "nome": "Commissioning & operations",
    "url": "https://epcradar.com/pdf/1565e0/commissioning.pdf",
-   "posti": 181,
-   "annunci": 181,
-   "nuove_14_giorni": 58,
+   "posti": 173,
+   "annunci": 173,
+   "nuove_14_giorni": 49,
    "nuove": [
+    {
+     "title": "Associate Production Engineer (Fixed Term Contract)",
+     "company": "McDermott",
+     "where": "Indonesia · Batam",
+     "visto": "2026-12-24"
+    },
+    {
+     "title": "Commissioning Supervisor (closes 30 Dec)",
+     "company": "NMDC Energy",
+     "where": "United Arab Emirates · Abu Dhabi",
+     "visto": "2026-12-24"
+    },
+    {
+     "title": "Lead Commissioning Engineer (closes 30 Dec)",
+     "company": "NMDC Energy",
+     "where": "United Arab Emirates · Abu Dhabi",
+     "visto": "2026-12-24"
+    },
+    {
+     "title": "Sr Commissioning Engineer (closes 30 Dec)",
+     "company": "NMDC Energy",
+     "where": "United Arab Emirates · Abu Dhabi",
+     "visto": "2026-12-24"
+    },
     {
      "title": "Commissioning Instrumentation Superintendent",
      "company": "SBM Offshore",
      "where": "China · Qidong",
      "visto": "2026-12-23"
-    },
-    {
-     "title": "Commissioning Mechanical Superintendent",
-     "company": "SBM Offshore",
-     "where": "China · Qidong",
-     "visto": "2026-12-23"
-    },
-    {
-     "title": "Senior Commissioning Engineer",
-     "company": "SBM Offshore",
-     "where": "China · Qidong",
-     "visto": "2026-12-23"
-    },
-    {
-     "title": "Field Professional- Directional Drilling- I/ II/ Senior",
-     "company": "Halliburton",
-     "where": "India · Mumbai",
-     "visto": "2026-12-23"
-    },
-    {
-     "title": "Field Professional Logging & Perforating",
-     "company": "Halliburton",
-     "where": "Australia · Perth",
-     "visto": "2026-12-22"
     }
    ]
   },
   "supervision": {
    "nome": "Supervisors & foremen",
    "url": "https://epcradar.com/pdf/1565e0/supervision.pdf",
-   "posti": 219,
-   "annunci": 211,
-   "nuove_14_giorni": 59,
+   "posti": 220,
+   "annunci": 212,
+   "nuove_14_giorni": 53,
    "nuove": [
+    {
+     "title": "Technical Superintendent",
+     "company": "Allseas",
+     "where": "Netherlands · Delft",
+     "visto": "2026-12-25"
+    },
+    {
+     "title": "Reforma, Chiapas, Mexico - Supervisor de Slickline - Wireline and Perforating - Commuter",
+     "company": "Halliburton",
+     "where": "Mexico · Reforma",
+     "visto": "2026-12-24"
+    },
+    {
+     "title": "Commissioning Supervisor (closes 30 Dec)",
+     "company": "NMDC Energy",
+     "where": "United Arab Emirates · Abu Dhabi",
+     "visto": "2026-12-24"
+    },
     {
      "title": "Supervisor de Produção",
      "company": "NOV",
@@ -337,33 +349,15 @@
      "company": "SBM Offshore",
      "where": "China · Qidong",
      "visto": "2026-12-23"
-    },
-    {
-     "title": "Commissioning Mechanical Superintendent",
-     "company": "SBM Offshore",
-     "where": "China · Qidong",
-     "visto": "2026-12-23"
-    },
-    {
-     "title": "Construction Piping Superintendent",
-     "company": "SBM Offshore",
-     "where": "China · Rushan, Weihai",
-     "visto": "2026-12-23"
-    },
-    {
-     "title": "Senior Technical Superintendent – Fleet Management",
-     "company": "Boskalis",
-     "where": "Netherlands · Papendrecht",
-     "visto": "2026-12-23"
     }
    ]
   },
   "engineering": {
    "nome": "Engineers & design",
    "url": "https://epcradar.com/pdf/1565e0/engineering.pdf",
-   "posti": 680,
-   "annunci": 680,
-   "nuove_14_giorni": 160,
+   "posti": 666,
+   "annunci": 666,
+   "nuove_14_giorni": 146,
    "nuove": [
     {
      "title": "Electrical Engineer Level II",
@@ -378,32 +372,38 @@
      "visto": "2026-12-24"
     },
     {
+     "title": "Mechanical Engineer",
+     "company": "McDermott",
+     "where": "India · Gurgaon",
+     "visto": "2026-12-24"
+    },
+    {
      "title": "Field Engineer III",
      "company": "Worley",
      "where": "India · Mumbai",
      "visto": "2026-12-24"
     },
     {
-     "title": "Construction Engineer",
-     "company": "SBM Offshore",
-     "where": "China · Gaomi, Weifang",
-     "visto": "2026-12-23"
-    },
-    {
-     "title": "Senior Commissioning Engineer",
-     "company": "SBM Offshore",
-     "where": "China · Qidong",
-     "visto": "2026-12-23"
+     "title": "Senior Instrumentation Engineer",
+     "company": "Worley",
+     "where": "India · Navi Mumbai",
+     "visto": "2026-12-24"
     }
    ]
   },
   "office": {
    "nome": "Procurement, planning & admin",
    "url": "https://epcradar.com/pdf/1565e0/office.pdf",
-   "posti": 184,
-   "annunci": 184,
-   "nuove_14_giorni": 53,
+   "posti": 180,
+   "annunci": 180,
+   "nuove_14_giorni": 51,
    "nuove": [
+    {
+     "title": "Associate Production Engineer (Fixed Term Contract)",
+     "company": "McDermott",
+     "where": "Indonesia · Batam",
+     "visto": "2026-12-24"
+    },
     {
      "title": "Senior Planner",
      "company": "Subsea7",
@@ -427,20 +427,14 @@
      "company": "Boskalis",
      "where": "Netherlands · Papendrecht",
      "visto": "2026-12-22"
-    },
-    {
-     "title": "Warehouse Storeperson",
-     "company": "Wood",
-     "where": "Australia · Lytton",
-     "visto": "2026-12-21"
     }
    ]
   },
   "marine": {
    "nome": "Marine",
    "url": "https://epcradar.com/pdf/1565e0/marine.pdf",
-   "posti": 28,
-   "annunci": 28,
+   "posti": 29,
+   "annunci": 29,
    "nuove_14_giorni": 6,
    "nuove": [
     {
